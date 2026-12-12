@@ -1,0 +1,169 @@
+2026-11-18T14:00:00Z INFO order-worker Synced SKU-200 with inventory.internal status=200
+2026-11-18T14:00:00Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:01Z INFO order-worker Synced SKU-201 with inventory.internal status=200
+2026-11-18T14:00:02Z INFO order-worker Synced SKU-202 with inventory.internal status=200
+2026-11-18T14:00:03Z INFO order-worker Synced SKU-203 with inventory.internal status=200
+2026-11-18T14:00:04Z INFO order-worker Synced SKU-204 with inventory.internal status=200
+2026-11-18T14:00:05Z INFO order-worker Synced SKU-205 with inventory.internal status=200
+2026-11-18T14:00:05Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:06Z INFO order-worker Synced SKU-206 with inventory.internal status=200
+2026-11-18T14:00:07Z INFO order-worker Synced SKU-207 with inventory.internal status=200
+2026-11-18T14:00:08Z INFO order-worker Synced SKU-208 with inventory.internal status=200
+2026-11-18T14:00:09Z INFO order-worker Synced SKU-209 with inventory.internal status=200
+2026-11-18T14:00:10Z INFO order-worker Synced SKU-210 with inventory.internal status=200
+2026-11-18T14:00:10Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:11Z INFO order-worker Synced SKU-211 with inventory.internal status=200
+2026-11-18T14:00:12Z INFO order-worker Synced SKU-212 with inventory.internal status=200
+2026-11-18T14:00:13Z INFO order-worker Synced SKU-213 with inventory.internal status=200
+2026-11-18T14:00:14Z INFO order-worker Synced SKU-214 with inventory.internal status=200
+2026-11-18T14:00:15Z INFO order-worker Synced SKU-215 with inventory.internal status=200
+2026-11-18T14:00:15Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:16Z INFO order-worker Synced SKU-216 with inventory.internal status=200
+2026-11-18T14:00:17Z INFO order-worker Synced SKU-217 with inventory.internal status=200
+2026-11-18T14:00:18Z INFO order-worker Synced SKU-218 with inventory.internal status=200
+2026-11-18T14:00:19Z INFO order-worker Synced SKU-219 with inventory.internal status=200
+2026-11-18T14:00:20Z INFO order-worker Synced SKU-220 with inventory.internal status=200
+2026-11-18T14:00:20Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:21Z INFO order-worker Synced SKU-221 with inventory.internal status=200
+2026-11-18T14:00:22Z INFO order-worker Synced SKU-222 with inventory.internal status=200
+2026-11-18T14:00:23Z INFO order-worker Synced SKU-223 with inventory.internal status=200
+2026-11-18T14:00:24Z INFO order-worker Synced SKU-224 with inventory.internal status=200
+2026-11-18T14:00:25Z INFO order-worker Synced SKU-225 with inventory.internal status=200
+2026-11-18T14:00:25Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:26Z INFO order-worker Synced SKU-226 with inventory.internal status=200
+2026-11-18T14:00:27Z INFO order-worker Synced SKU-227 with inventory.internal status=200
+2026-11-18T14:00:28Z INFO order-worker Synced SKU-228 with inventory.internal status=200
+2026-11-18T14:00:29Z INFO order-worker Synced SKU-229 with inventory.internal status=200
+2026-11-18T14:00:30Z INFO order-worker Synced SKU-230 with inventory.internal status=200
+2026-11-18T14:00:30Z INFO metrics-agent Scraped prometheus targets count=14 duration_ms=11
+2026-11-18T14:00:31Z INFO order-worker Synced SKU-231 with inventory.internal status=200
+2026-11-18T14:00:32Z INFO order-worker Synced SKU-232 with inventory.internal status=200
+2026-11-18T14:00:33Z INFO order-worker Synced SKU-233 with inventory.internal status=200
+2026-11-18T14:00:34Z INFO order-worker Synced SKU-234 with inventory.internal status=200
+2026-11-18T14:00:38Z WARN kube-dns CoreDNS reload failed: plugin/file: /etc/coredns/Corefile:12 - syntax error near 'forward'
+2026-11-18T14:00:40Z ERROR kube-dns CrashLoopBackOff restarting coredns pod coredns-7c9f
+2026-11-18T14:00:42Z ERROR order-worker Failed updating inventory for order=ord-800 status=500 req_id=req-3e8-1f4
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:44Z ERROR order-worker Failed updating inventory for order=ord-801 status=500 req_id=req-3f9-213
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:46Z ERROR order-worker Failed updating inventory for order=ord-802 status=500 req_id=req-40a-232
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:48Z ERROR order-worker Failed updating inventory for order=ord-803 status=500 req_id=req-41b-251
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:50Z ERROR order-worker Failed updating inventory for order=ord-804 status=500 req_id=req-42c-270
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:52Z ERROR order-worker Failed updating inventory for order=ord-805 status=500 req_id=req-43d-28f
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:54Z ERROR order-worker Failed updating inventory for order=ord-806 status=500 req_id=req-44e-2ae
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:56Z ERROR order-worker Failed updating inventory for order=ord-807 status=500 req_id=req-45f-2cd
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:00:58Z ERROR order-worker Failed updating inventory for order=ord-808 status=500 req_id=req-470-2ec
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:00Z ERROR order-worker Failed updating inventory for order=ord-809 status=500 req_id=req-481-30b
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:02Z ERROR order-worker Failed updating inventory for order=ord-810 status=500 req_id=req-492-32a
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:04Z ERROR order-worker Failed updating inventory for order=ord-811 status=500 req_id=req-4a3-349
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:06Z ERROR order-worker Failed updating inventory for order=ord-812 status=500 req_id=req-4b4-368
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:08Z ERROR order-worker Failed updating inventory for order=ord-813 status=500 req_id=req-4c5-387
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:10Z ERROR order-worker Failed updating inventory for order=ord-814 status=500 req_id=req-4d6-3a6
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:12Z ERROR order-worker Failed updating inventory for order=ord-815 status=500 req_id=req-4e7-3c5
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:14Z ERROR order-worker Failed updating inventory for order=ord-816 status=500 req_id=req-4f8-3e4
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:16Z ERROR order-worker Failed updating inventory for order=ord-817 status=500 req_id=req-509-403
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:18Z ERROR order-worker Failed updating inventory for order=ord-818 status=500 req_id=req-51a-422
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:20Z ERROR order-worker Failed updating inventory for order=ord-819 status=500 req_id=req-52b-441
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:22Z ERROR order-worker Failed updating inventory for order=ord-820 status=500 req_id=req-53c-460
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:24Z ERROR order-worker Failed updating inventory for order=ord-821 status=500 req_id=req-54d-47f
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:26Z ERROR order-worker Failed updating inventory for order=ord-822 status=500 req_id=req-55e-49e
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:28Z ERROR order-worker Failed updating inventory for order=ord-823 status=500 req_id=req-56f-4bd
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution
+2026-11-18T14:01:30Z ERROR order-worker Failed updating inventory for order=ord-824 status=500 req_id=req-580-4dc
+Traceback (most recent call last):
+  File "/app/worker/sync.py", line 63, in push_inventory
+    r = requests.post("http://inventory.internal:8080/reserve", json=payload)
+requests.exceptions.ConnectionError: [Errno -3] Temporary failure in name resolution

@@ -1,0 +1,134 @@
+2026-11-18T14:00:00Z INFO api-gateway GET /api/profile status=200 user_id=u-100 duration_ms=8
+2026-11-18T14:00:00Z WARN media-uploader Slow client upload size_mb=12 duration_ms=1920 req_id=req-3e8-1f4
+2026-11-18T14:00:01Z INFO api-gateway GET /api/profile status=200 user_id=u-101 duration_ms=9
+2026-11-18T14:00:02Z INFO api-gateway GET /api/profile status=200 user_id=u-102 duration_ms=10
+2026-11-18T14:00:03Z INFO api-gateway GET /api/profile status=200 user_id=u-103 duration_ms=11
+2026-11-18T14:00:04Z INFO api-gateway GET /api/profile status=200 user_id=u-104 duration_ms=12
+2026-11-18T14:00:05Z INFO api-gateway GET /api/profile status=200 user_id=u-105 duration_ms=8
+2026-11-18T14:00:06Z INFO api-gateway GET /api/profile status=200 user_id=u-106 duration_ms=9
+2026-11-18T14:00:07Z INFO api-gateway GET /api/profile status=200 user_id=u-107 duration_ms=10
+2026-11-18T14:00:08Z INFO api-gateway GET /api/profile status=200 user_id=u-108 duration_ms=11
+2026-11-18T14:00:08Z WARN media-uploader Slow client upload size_mb=12 duration_ms=1920 req_id=req-470-2ec
+2026-11-18T14:00:09Z INFO api-gateway GET /api/profile status=200 user_id=u-109 duration_ms=12
+2026-11-18T14:00:10Z INFO api-gateway GET /api/profile status=200 user_id=u-110 duration_ms=8
+2026-11-18T14:00:11Z INFO api-gateway GET /api/profile status=200 user_id=u-111 duration_ms=9
+2026-11-18T14:00:12Z INFO api-gateway GET /api/profile status=200 user_id=u-112 duration_ms=10
+2026-11-18T14:00:13Z INFO api-gateway GET /api/profile status=200 user_id=u-113 duration_ms=11
+2026-11-18T14:00:14Z INFO api-gateway GET /api/profile status=200 user_id=u-114 duration_ms=12
+2026-11-18T14:00:15Z INFO api-gateway GET /api/profile status=200 user_id=u-115 duration_ms=8
+2026-11-18T14:00:16Z INFO api-gateway GET /api/profile status=200 user_id=u-116 duration_ms=9
+2026-11-18T14:00:16Z WARN media-uploader Slow client upload size_mb=12 duration_ms=1920 req_id=req-4f8-3e4
+2026-11-18T14:00:17Z INFO api-gateway GET /api/profile status=200 user_id=u-117 duration_ms=10
+2026-11-18T14:00:18Z INFO api-gateway GET /api/profile status=200 user_id=u-118 duration_ms=11
+2026-11-18T14:00:19Z INFO api-gateway GET /api/profile status=200 user_id=u-119 duration_ms=12
+2026-11-18T14:00:20Z INFO api-gateway GET /api/profile status=200 user_id=u-120 duration_ms=8
+2026-11-18T14:00:21Z INFO api-gateway GET /api/profile status=200 user_id=u-121 duration_ms=9
+2026-11-18T14:00:22Z INFO api-gateway GET /api/profile status=200 user_id=u-122 duration_ms=10
+2026-11-18T14:00:23Z INFO api-gateway GET /api/profile status=200 user_id=u-123 duration_ms=11
+2026-11-18T14:00:24Z INFO api-gateway GET /api/profile status=200 user_id=u-124 duration_ms=12
+2026-11-18T14:00:24Z WARN media-uploader Slow client upload size_mb=12 duration_ms=1920 req_id=req-580-4dc
+2026-11-18T14:00:25Z INFO api-gateway GET /api/profile status=200 user_id=u-125 duration_ms=8
+2026-11-18T14:00:26Z INFO api-gateway GET /api/profile status=200 user_id=u-126 duration_ms=9
+2026-11-18T14:00:27Z INFO api-gateway GET /api/profile status=200 user_id=u-127 duration_ms=10
+2026-11-18T14:00:28Z INFO api-gateway GET /api/profile status=200 user_id=u-128 duration_ms=11
+2026-11-18T14:00:29Z INFO api-gateway GET /api/profile status=200 user_id=u-129 duration_ms=12
+2026-11-18T14:00:30Z INFO api-gateway GET /api/profile status=200 user_id=u-130 duration_ms=8
+2026-11-18T14:00:31Z INFO api-gateway GET /api/profile status=200 user_id=u-131 duration_ms=9
+2026-11-18T14:00:32Z INFO api-gateway GET /api/profile status=200 user_id=u-132 duration_ms=10
+2026-11-18T14:00:32Z WARN media-uploader Slow client upload size_mb=12 duration_ms=1920 req_id=req-608-5d4
+2026-11-18T14:00:33Z INFO api-gateway GET /api/profile status=200 user_id=u-133 duration_ms=11
+2026-11-18T14:00:34Z INFO api-gateway GET /api/profile status=200 user_id=u-134 duration_ms=12
+2026-11-18T14:00:35Z INFO api-gateway GET /api/profile status=200 user_id=u-135 duration_ms=8
+2026-11-18T14:00:36Z INFO api-gateway GET /api/profile status=200 user_id=u-136 duration_ms=9
+2026-11-18T14:00:37Z INFO api-gateway GET /api/profile status=200 user_id=u-137 duration_ms=10
+2026-11-18T14:00:38Z INFO api-gateway GET /api/profile status=200 user_id=u-138 duration_ms=11
+2026-11-18T14:00:39Z INFO api-gateway GET /api/profile status=200 user_id=u-139 duration_ms=12
+2026-11-18T14:00:45Z WARN redis-session Used memory 510MB/512MB, eviction policy volatile-lru triggered
+2026-11-18T14:00:47Z ERROR redis-session OOM command not allowed when used memory > 'maxmemory' during SET session:u-777
+2026-11-18T14:00:49Z ERROR api-gateway Session lookup miss in redis for sid=sess_1000, returning status=401 Unauthorized req_id=req-17d4-2648
+10.24.1.10 - - [18/Nov/2026:14:00:49 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1e78-3264
+2026-11-18T14:00:50Z ERROR api-gateway Session lookup miss in redis for sid=sess_1001, returning status=401 Unauthorized req_id=req-17e5-2667
+2026-11-18T14:00:51Z ERROR api-gateway Session lookup miss in redis for sid=sess_1002, returning status=401 Unauthorized req_id=req-17f6-2686
+2026-11-18T14:00:52Z ERROR api-gateway Session lookup miss in redis for sid=sess_1003, returning status=401 Unauthorized req_id=req-1807-26a5
+10.24.4.49 - - [18/Nov/2026:14:00:52 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1eab-32c1
+2026-11-18T14:00:53Z ERROR api-gateway Session lookup miss in redis for sid=sess_1004, returning status=401 Unauthorized req_id=req-1818-26c4
+2026-11-18T14:00:54Z ERROR api-gateway Session lookup miss in redis for sid=sess_1005, returning status=401 Unauthorized req_id=req-1829-26e3
+2026-11-18T14:00:55Z ERROR api-gateway Session lookup miss in redis for sid=sess_1006, returning status=401 Unauthorized req_id=req-183a-2702
+10.24.7.88 - - [18/Nov/2026:14:00:55 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1ede-331e
+2026-11-18T14:00:56Z ERROR api-gateway Session lookup miss in redis for sid=sess_1007, returning status=401 Unauthorized req_id=req-184b-2721
+2026-11-18T14:00:57Z ERROR api-gateway Session lookup miss in redis for sid=sess_1008, returning status=401 Unauthorized req_id=req-185c-2740
+2026-11-18T14:00:58Z ERROR api-gateway Session lookup miss in redis for sid=sess_1009, returning status=401 Unauthorized req_id=req-186d-275f
+10.24.2.127 - - [18/Nov/2026:14:00:58 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1f11-337b
+2026-11-18T14:00:59Z ERROR api-gateway Session lookup miss in redis for sid=sess_1010, returning status=401 Unauthorized req_id=req-187e-277e
+2026-11-18T14:01:00Z ERROR api-gateway Session lookup miss in redis for sid=sess_1011, returning status=401 Unauthorized req_id=req-188f-279d
+2026-11-18T14:01:01Z ERROR api-gateway Session lookup miss in redis for sid=sess_1012, returning status=401 Unauthorized req_id=req-18a0-27bc
+10.24.5.166 - - [18/Nov/2026:14:01:01 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1f44-33d8
+2026-11-18T14:01:02Z ERROR api-gateway Session lookup miss in redis for sid=sess_1013, returning status=401 Unauthorized req_id=req-18b1-27db
+2026-11-18T14:01:03Z ERROR api-gateway Session lookup miss in redis for sid=sess_1014, returning status=401 Unauthorized req_id=req-18c2-27fa
+2026-11-18T14:01:04Z ERROR api-gateway Session lookup miss in redis for sid=sess_1015, returning status=401 Unauthorized req_id=req-18d3-2819
+10.24.8.205 - - [18/Nov/2026:14:01:04 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1f77-3435
+2026-11-18T14:01:05Z ERROR api-gateway Session lookup miss in redis for sid=sess_1016, returning status=401 Unauthorized req_id=req-18e4-2838
+2026-11-18T14:01:06Z ERROR api-gateway Session lookup miss in redis for sid=sess_1017, returning status=401 Unauthorized req_id=req-18f5-2857
+2026-11-18T14:01:07Z ERROR api-gateway Session lookup miss in redis for sid=sess_1018, returning status=401 Unauthorized req_id=req-1906-2876
+10.24.3.244 - - [18/Nov/2026:14:01:07 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1faa-3492
+2026-11-18T14:01:08Z ERROR api-gateway Session lookup miss in redis for sid=sess_1019, returning status=401 Unauthorized req_id=req-1917-2895
+2026-11-18T14:01:09Z ERROR api-gateway Session lookup miss in redis for sid=sess_1020, returning status=401 Unauthorized req_id=req-1928-28b4
+2026-11-18T14:01:10Z ERROR api-gateway Session lookup miss in redis for sid=sess_1021, returning status=401 Unauthorized req_id=req-1939-28d3
+10.24.6.43 - - [18/Nov/2026:14:01:10 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-1fdd-34ef
+2026-11-18T14:01:11Z ERROR api-gateway Session lookup miss in redis for sid=sess_1022, returning status=401 Unauthorized req_id=req-194a-28f2
+2026-11-18T14:01:12Z ERROR api-gateway Session lookup miss in redis for sid=sess_1023, returning status=401 Unauthorized req_id=req-195b-2911
+2026-11-18T14:01:13Z ERROR api-gateway Session lookup miss in redis for sid=sess_1024, returning status=401 Unauthorized req_id=req-196c-2930
+10.24.1.82 - - [18/Nov/2026:14:01:13 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2010-354c
+2026-11-18T14:01:14Z ERROR api-gateway Session lookup miss in redis for sid=sess_1025, returning status=401 Unauthorized req_id=req-197d-294f
+2026-11-18T14:01:15Z ERROR api-gateway Session lookup miss in redis for sid=sess_1026, returning status=401 Unauthorized req_id=req-198e-296e
+2026-11-18T14:01:16Z ERROR api-gateway Session lookup miss in redis for sid=sess_1027, returning status=401 Unauthorized req_id=req-199f-298d
+10.24.4.121 - - [18/Nov/2026:14:01:16 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2043-35a9
+2026-11-18T14:01:17Z ERROR api-gateway Session lookup miss in redis for sid=sess_1028, returning status=401 Unauthorized req_id=req-19b0-29ac
+2026-11-18T14:01:18Z ERROR api-gateway Session lookup miss in redis for sid=sess_1029, returning status=401 Unauthorized req_id=req-19c1-29cb
+2026-11-18T14:01:19Z ERROR api-gateway Session lookup miss in redis for sid=sess_1030, returning status=401 Unauthorized req_id=req-19d2-29ea
+10.24.7.160 - - [18/Nov/2026:14:01:19 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2076-3606
+2026-11-18T14:01:20Z ERROR api-gateway Session lookup miss in redis for sid=sess_1031, returning status=401 Unauthorized req_id=req-19e3-2a09
+2026-11-18T14:01:21Z ERROR api-gateway Session lookup miss in redis for sid=sess_1032, returning status=401 Unauthorized req_id=req-19f4-2a28
+2026-11-18T14:01:22Z ERROR api-gateway Session lookup miss in redis for sid=sess_1033, returning status=401 Unauthorized req_id=req-1a05-2a47
+10.24.2.199 - - [18/Nov/2026:14:01:22 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-20a9-3663
+2026-11-18T14:01:23Z ERROR api-gateway Session lookup miss in redis for sid=sess_1034, returning status=401 Unauthorized req_id=req-1a16-2a66
+2026-11-18T14:01:24Z ERROR api-gateway Session lookup miss in redis for sid=sess_1035, returning status=401 Unauthorized req_id=req-1a27-2a85
+2026-11-18T14:01:25Z ERROR api-gateway Session lookup miss in redis for sid=sess_1036, returning status=401 Unauthorized req_id=req-1a38-2aa4
+10.24.5.238 - - [18/Nov/2026:14:01:25 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-20dc-36c0
+2026-11-18T14:01:26Z ERROR api-gateway Session lookup miss in redis for sid=sess_1037, returning status=401 Unauthorized req_id=req-1a49-2ac3
+2026-11-18T14:01:27Z ERROR api-gateway Session lookup miss in redis for sid=sess_1038, returning status=401 Unauthorized req_id=req-1a5a-2ae2
+2026-11-18T14:01:28Z ERROR api-gateway Session lookup miss in redis for sid=sess_1039, returning status=401 Unauthorized req_id=req-1a6b-2b01
+10.24.8.37 - - [18/Nov/2026:14:01:28 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-210f-371d
+2026-11-18T14:01:29Z ERROR api-gateway Session lookup miss in redis for sid=sess_1040, returning status=401 Unauthorized req_id=req-1a7c-2b20
+2026-11-18T14:01:30Z ERROR api-gateway Session lookup miss in redis for sid=sess_1041, returning status=401 Unauthorized req_id=req-1a8d-2b3f
+2026-11-18T14:01:31Z ERROR api-gateway Session lookup miss in redis for sid=sess_1042, returning status=401 Unauthorized req_id=req-1a9e-2b5e
+10.24.3.76 - - [18/Nov/2026:14:01:31 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2142-377a
+2026-11-18T14:01:32Z ERROR api-gateway Session lookup miss in redis for sid=sess_1043, returning status=401 Unauthorized req_id=req-1aaf-2b7d
+2026-11-18T14:01:33Z ERROR api-gateway Session lookup miss in redis for sid=sess_1044, returning status=401 Unauthorized req_id=req-1ac0-2b9c
+2026-11-18T14:01:34Z ERROR api-gateway Session lookup miss in redis for sid=sess_1045, returning status=401 Unauthorized req_id=req-1ad1-2bbb
+10.24.6.115 - - [18/Nov/2026:14:01:34 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2175-37d7
+2026-11-18T14:01:35Z ERROR api-gateway Session lookup miss in redis for sid=sess_1046, returning status=401 Unauthorized req_id=req-1ae2-2bda
+2026-11-18T14:01:36Z ERROR api-gateway Session lookup miss in redis for sid=sess_1047, returning status=401 Unauthorized req_id=req-1af3-2bf9
+2026-11-18T14:01:37Z ERROR api-gateway Session lookup miss in redis for sid=sess_1048, returning status=401 Unauthorized req_id=req-1b04-2c18
+10.24.1.154 - - [18/Nov/2026:14:01:37 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-21a8-3834
+2026-11-18T14:01:38Z ERROR api-gateway Session lookup miss in redis for sid=sess_1049, returning status=401 Unauthorized req_id=req-1b15-2c37
+2026-11-18T14:01:39Z ERROR api-gateway Session lookup miss in redis for sid=sess_1050, returning status=401 Unauthorized req_id=req-1b26-2c56
+2026-11-18T14:01:40Z ERROR api-gateway Session lookup miss in redis for sid=sess_1051, returning status=401 Unauthorized req_id=req-1b37-2c75
+10.24.4.193 - - [18/Nov/2026:14:01:40 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-21db-3891
+2026-11-18T14:01:41Z ERROR api-gateway Session lookup miss in redis for sid=sess_1052, returning status=401 Unauthorized req_id=req-1b48-2c94
+2026-11-18T14:01:42Z ERROR api-gateway Session lookup miss in redis for sid=sess_1053, returning status=401 Unauthorized req_id=req-1b59-2cb3
+2026-11-18T14:01:43Z ERROR api-gateway Session lookup miss in redis for sid=sess_1054, returning status=401 Unauthorized req_id=req-1b6a-2cd2
+10.24.7.232 - - [18/Nov/2026:14:01:43 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-220e-38ee
+2026-11-18T14:01:44Z ERROR api-gateway Session lookup miss in redis for sid=sess_1055, returning status=401 Unauthorized req_id=req-1b7b-2cf1
+2026-11-18T14:01:45Z ERROR api-gateway Session lookup miss in redis for sid=sess_1056, returning status=401 Unauthorized req_id=req-1b8c-2d10
+2026-11-18T14:01:46Z ERROR api-gateway Session lookup miss in redis for sid=sess_1057, returning status=401 Unauthorized req_id=req-1b9d-2d2f
+10.24.2.31 - - [18/Nov/2026:14:01:46 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2241-394b
+2026-11-18T14:01:47Z ERROR api-gateway Session lookup miss in redis for sid=sess_1058, returning status=401 Unauthorized req_id=req-1bae-2d4e
+2026-11-18T14:01:48Z ERROR api-gateway Session lookup miss in redis for sid=sess_1059, returning status=401 Unauthorized req_id=req-1bbf-2d6d
+2026-11-18T14:01:49Z ERROR api-gateway Session lookup miss in redis for sid=sess_1060, returning status=401 Unauthorized req_id=req-1bd0-2d8c
+10.24.5.70 - - [18/Nov/2026:14:01:49 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-2274-39a8
+2026-11-18T14:01:50Z ERROR api-gateway Session lookup miss in redis for sid=sess_1061, returning status=401 Unauthorized req_id=req-1be1-2dab
+2026-11-18T14:01:51Z ERROR api-gateway Session lookup miss in redis for sid=sess_1062, returning status=401 Unauthorized req_id=req-1bf2-2dca
+2026-11-18T14:01:52Z ERROR api-gateway Session lookup miss in redis for sid=sess_1063, returning status=401 Unauthorized req_id=req-1c03-2de9
+10.24.8.109 - - [18/Nov/2026:14:01:52 +0000] "GET /api/dashboard HTTP/1.1" 401 89 "-" "Mozilla/5.0" req_id=req-22a7-3a05
+2026-11-18T14:01:53Z ERROR api-gateway Session lookup miss in redis for sid=sess_1064, returning status=401 Unauthorized req_id=req-1c14-2e08

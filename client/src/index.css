@@ -1,0 +1,317 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0b2545;
+  background:
+    radial-gradient(ellipse 90% 45% at 50% -10%, rgba(255, 255, 255, 0.92), transparent 70%),
+    radial-gradient(circle at 18% 18%, rgba(103, 232, 249, 0.35), transparent 45%),
+    radial-gradient(circle at 82% 12%, rgba(45, 212, 191, 0.28), transparent 42%),
+    linear-gradient(175deg, #f3fdff 0%, #d9f5fb 38%, #bcebf7 75%, #a5e2f3 100%);
+  min-height: 100vh;
+}
+
+.font-display, h1, h2, h3 {
+  font-family: "Outfit", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-section {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-ui {
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-code {
+  font-family: "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Gentle sonar pulse ring in the hero radar */
+@keyframes sonar-ping {
+  0% {
+    transform: scale(0.55);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.sonar-ring {
+  transform-origin: center;
+  animation: sonar-ping 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.sonar-ring-delay {
+  transform-origin: center;
+  animation: sonar-ping 3.2s cubic-bezier(0.16, 1, 0.3, 1) 1.6s infinite;
+}
+
+/* Vertical sonar scanner sweep inside the hero preview card */
+@keyframes sonar-scan {
+  0% {
+    transform: translateY(-20%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.9;
+  }
+  80% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(420%);
+    opacity: 0;
+  }
+}
+
+.sonar-scan-beam {
+  animation: sonar-scan 3.4s ease-in-out infinite;
+}
+
+/* Staggered pulse on the 3 mini log lines as sonar sweeps through */
+@keyframes row-pulse {
+  0%, 100% {
+    transform: translateX(0);
+    border-color: rgba(203, 213, 225, 0.8);
+  }
+  45% {
+    transform: translateX(3px);
+    border-color: rgba(20, 184, 166, 0.65);
+  }
+}
+
+.hero-log-row-1 {
+  animation: row-pulse 3.4s ease-in-out 0.1s infinite;
+}
+.hero-log-row-2 {
+  animation: row-pulse 3.4s ease-in-out 0.45s infinite;
+}
+.hero-log-row-3 {
+  animation: row-pulse 3.4s ease-in-out 0.8s infinite;
+}
+
+/* Travelling highlight along the confidence bar */
+@keyframes bar-sheen {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(240%);
+  }
+}
+
+.bar-shimmer {
+  animation: bar-sheen 2.6s ease-in-out infinite;
+}
+
+/* Gentle floating motion for the extracted root-cause card */
+@keyframes float-card {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.hero-float-card {
+  animation: float-card 4s ease-in-out infinite;
+}
+
+/* Sunlit water caustic shimmer rays at the surface */
+.water-caustics {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(112deg, transparent 15%, rgba(255, 255, 255, 0.42) 24%, transparent 34%),
+    linear-gradient(124deg, transparent 42%, rgba(165, 243, 252, 0.35) 52%, transparent 62%),
+    linear-gradient(106deg, transparent 68%, rgba(255, 255, 255, 0.32) 76%, transparent 86%);
+  background-size: 160% 100%;
+  animation: caustic-drift 14s ease-in-out infinite alternate;
+}
+
+@keyframes caustic-drift {
+  0% {
+    background-position: 0% 0%;
+    opacity: 0.75;
+  }
+  100% {
+    background-position: 35% 0%;
+    opacity: 1;
+  }
+}
+
+/* Frosted liquid-glass panels */
+.frosted-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 253, 255, 0.62) 100%);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 12px 34px -14px rgba(11, 56, 88, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 0 0 1px rgba(13, 148, 136, 0.14);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.frosted-panel:hover {
+  box-shadow:
+    0 16px 40px -14px rgba(13, 148, 136, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 0 0 1px rgba(13, 148, 136, 0.24);
+}
+
+/* Glossy 3D-feel ambient underwater bubbles */
+.ambient-bubble {
+  position: fixed;
+  bottom: -48px;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 32% 28%,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(224, 249, 255, 0.55) 38%,
+    rgba(20, 184, 166, 0.22) 78%,
+    rgba(255, 255, 255, 0.65) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset -3px -3px 8px rgba(13, 148, 136, 0.18),
+    0 4px 14px rgba(14, 116, 144, 0.12);
+  pointer-events: none;
+  animation: ambient-rise linear infinite;
+}
+
+@keyframes ambient-rise {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.85);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  50% {
+    transform: translateY(-54vh) translateX(18px) scale(1);
+    opacity: 0.7;
+  }
+  88% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(-112vh) translateX(-12px) scale(1.12);
+    opacity: 0;
+  }
+}
+
+/* Concentric click water ripples */
+.water-ripple {
+  position: fixed;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  margin-top: -11px;
+  border-radius: 9999px;
+  border: 2.5px solid rgba(13, 148, 136, 0.75);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.25) 0%, rgba(45, 212, 191, 0.22) 65%, transparent 100%);
+  box-shadow: 0 0 12px rgba(20, 184, 166, 0.35);
+  pointer-events: none;
+  animation: ripple-expand 850ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.water-ripple-inner {
+  position: fixed;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  margin-top: -8px;
+  border-radius: 9999px;
+  border: 2px solid rgba(14, 165, 233, 0.65);
+  pointer-events: none;
+  animation: ripple-expand-inner 900ms cubic-bezier(0.16, 1, 0.3, 1) 90ms forwards;
+  opacity: 0;
+}
+
+@keyframes ripple-expand {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(6.2);
+    opacity: 0;
+  }
+}
+
+@keyframes ripple-expand-inner {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(5.0);
+    opacity: 0;
+  }
+}
+
+/* Glossy rising micro-bubbles on click */
+.click-bubble {
+  position: fixed;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 30% 28%,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(165, 243, 252, 0.65) 55%,
+    rgba(13, 148, 136, 0.32) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.22);
+  pointer-events: none;
+  animation: click-bubble-rise 950ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes click-bubble-rise {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.6);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(-42px) translateX(var(--drift-x, 8px)) scale(1.05);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-88px) translateX(calc(var(--drift-x, 8px) * -0.5)) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .water-caustics,
+  .ambient-bubble,
+  .water-ripple,
+  .water-ripple-inner,
+  .click-bubble,
+  .sonar-ring,
+  .sonar-ring-delay,
+  .sonar-scan-beam,
+  .hero-log-row-1,
+  .hero-log-row-2,
+  .hero-log-row-3,
+  .bar-shimmer,
+  .hero-float-card {
+    animation: none !important;
+    display: none !important;
+  }
+}

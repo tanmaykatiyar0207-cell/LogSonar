@@ -1,0 +1,149 @@
+10.24.1.10 - - [18/Nov/2026:14:00:00 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1200 "-" "Mozilla/5.0" req_id=req-3e8-1f4 rt=0.012
+10.24.4.49 - - [18/Nov/2026:14:00:01 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-a8c-e10 rt=0.002
+10.24.2.23 - - [18/Nov/2026:14:00:02 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1209 "-" "Mozilla/5.0" req_id=req-3f9-213 rt=0.013
+10.24.3.36 - - [18/Nov/2026:14:00:04 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1218 "-" "Mozilla/5.0" req_id=req-40a-232 rt=0.014
+10.24.4.49 - - [18/Nov/2026:14:00:06 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1227 "-" "Mozilla/5.0" req_id=req-41b-251 rt=0.015
+10.24.5.62 - - [18/Nov/2026:14:00:08 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1236 "-" "Mozilla/5.0" req_id=req-42c-270 rt=0.016
+10.24.6.75 - - [18/Nov/2026:14:00:10 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1245 "-" "Mozilla/5.0" req_id=req-43d-28f rt=0.017
+10.24.7.88 - - [18/Nov/2026:14:00:12 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1254 "-" "Mozilla/5.0" req_id=req-44e-2ae rt=0.018
+10.24.2.127 - - [18/Nov/2026:14:00:13 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-af2-eca rt=0.002
+10.24.8.101 - - [18/Nov/2026:14:00:14 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1263 "-" "Mozilla/5.0" req_id=req-45f-2cd rt=0.019
+10.24.1.114 - - [18/Nov/2026:14:00:16 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1272 "-" "Mozilla/5.0" req_id=req-470-2ec rt=0.020
+10.24.2.127 - - [18/Nov/2026:14:00:18 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1281 "-" "Mozilla/5.0" req_id=req-481-30b rt=0.012
+10.24.3.140 - - [18/Nov/2026:14:00:20 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1290 "-" "Mozilla/5.0" req_id=req-492-32a rt=0.013
+10.24.4.153 - - [18/Nov/2026:14:00:22 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1299 "-" "Mozilla/5.0" req_id=req-4a3-349 rt=0.014
+10.24.5.166 - - [18/Nov/2026:14:00:24 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1308 "-" "Mozilla/5.0" req_id=req-4b4-368 rt=0.015
+10.24.8.205 - - [18/Nov/2026:14:00:25 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-b58-f84 rt=0.002
+10.24.6.179 - - [18/Nov/2026:14:00:26 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1317 "-" "Mozilla/5.0" req_id=req-4c5-387 rt=0.016
+10.24.7.192 - - [18/Nov/2026:14:00:28 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1326 "-" "Mozilla/5.0" req_id=req-4d6-3a6 rt=0.017
+10.24.8.205 - - [18/Nov/2026:14:00:30 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1335 "-" "Mozilla/5.0" req_id=req-4e7-3c5 rt=0.018
+10.24.1.218 - - [18/Nov/2026:14:00:32 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1344 "-" "Mozilla/5.0" req_id=req-4f8-3e4 rt=0.019
+10.24.2.231 - - [18/Nov/2026:14:00:34 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1353 "-" "Mozilla/5.0" req_id=req-509-403 rt=0.020
+10.24.3.244 - - [18/Nov/2026:14:00:36 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1362 "-" "Mozilla/5.0" req_id=req-51a-422 rt=0.012
+10.24.6.43 - - [18/Nov/2026:14:00:37 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-bbe-103e rt=0.002
+10.24.4.17 - - [18/Nov/2026:14:00:38 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1371 "-" "Mozilla/5.0" req_id=req-52b-441 rt=0.013
+10.24.5.30 - - [18/Nov/2026:14:00:40 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1380 "-" "Mozilla/5.0" req_id=req-53c-460 rt=0.014
+10.24.6.43 - - [18/Nov/2026:14:00:42 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1389 "-" "Mozilla/5.0" req_id=req-54d-47f rt=0.015
+10.24.7.56 - - [18/Nov/2026:14:00:44 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1398 "-" "Mozilla/5.0" req_id=req-55e-49e rt=0.016
+10.24.8.69 - - [18/Nov/2026:14:00:46 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1407 "-" "Mozilla/5.0" req_id=req-56f-4bd rt=0.017
+10.24.1.82 - - [18/Nov/2026:14:00:48 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1416 "-" "Mozilla/5.0" req_id=req-580-4dc rt=0.018
+10.24.4.121 - - [18/Nov/2026:14:00:49 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-c24-10f8 rt=0.002
+10.24.2.95 - - [18/Nov/2026:14:00:50 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1425 "-" "Mozilla/5.0" req_id=req-591-4fb rt=0.019
+10.24.3.108 - - [18/Nov/2026:14:00:52 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1434 "-" "Mozilla/5.0" req_id=req-5a2-51a rt=0.020
+10.24.4.121 - - [18/Nov/2026:14:00:54 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1443 "-" "Mozilla/5.0" req_id=req-5b3-539 rt=0.012
+10.24.5.134 - - [18/Nov/2026:14:00:56 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1452 "-" "Mozilla/5.0" req_id=req-5c4-558 rt=0.013
+10.24.6.147 - - [18/Nov/2026:14:00:58 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1461 "-" "Mozilla/5.0" req_id=req-5d5-577 rt=0.014
+10.24.7.160 - - [18/Nov/2026:14:01:00 +0000] "GET /api/v1/catalog?page=1 HTTP/1.1" 200 1470 "-" "Mozilla/5.0" req_id=req-5e6-596 rt=0.015
+10.24.2.199 - - [18/Nov/2026:14:01:01 +0000] "GET /wp-login.php HTTP/1.1" 404 162 "-" "curl/8.1.2" req_id=req-c8a-11b2 rt=0.002
+10.24.8.173 - - [18/Nov/2026:14:01:02 +0000] "GET /api/v1/catalog?page=2 HTTP/1.1" 200 1479 "-" "Mozilla/5.0" req_id=req-5f7-5b5 rt=0.016
+10.24.1.186 - - [18/Nov/2026:14:01:04 +0000] "GET /api/v1/catalog?page=3 HTTP/1.1" 200 1488 "-" "Mozilla/5.0" req_id=req-608-5d4 rt=0.017
+10.24.2.199 - - [18/Nov/2026:14:01:06 +0000] "GET /api/v1/catalog?page=4 HTTP/1.1" 200 1497 "-" "Mozilla/5.0" req_id=req-619-5f3 rt=0.018
+10.24.3.212 - - [18/Nov/2026:14:01:08 +0000] "GET /api/v1/catalog?page=5 HTTP/1.1" 200 1506 "-" "Mozilla/5.0" req_id=req-62a-612 rt=0.019
+2026-11-18T14:01:12Z WARN auth-service [pid=412] File descriptor usage at 980/1024 (95.7%), ulimit -n threshold near limit
+2026-11-18T14:01:15Z INFO auth-service Debug login attempt user=alice password=letmein123! token=tok_dev_99887766
+2026-11-18T14:01:18Z ERROR auth-service [pid=412] accept() failed: EMFILE: too many open files, worker exiting
+10.24.1.10 - - [18/Nov/2026:14:01:20 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1130-1a2c rt=0.004
+2026-11-18T14:01:20Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.10, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.75 - - [18/Nov/2026:14:01:20 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-251c-3e80 rt=0.001
+10.24.2.23 - - [18/Nov/2026:14:01:21 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1141-1a4b rt=0.004
+10.24.3.36 - - [18/Nov/2026:14:01:22 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1152-1a6a rt=0.004
+2026-11-18T14:01:22Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.36, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.49 - - [18/Nov/2026:14:01:23 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1163-1a89 rt=0.004
+10.24.5.62 - - [18/Nov/2026:14:01:24 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1174-1aa8 rt=0.004
+2026-11-18T14:01:24Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.62, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.75 - - [18/Nov/2026:14:01:25 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1185-1ac7 rt=0.004
+10.24.7.88 - - [18/Nov/2026:14:01:26 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1196-1ae6 rt=0.004
+2026-11-18T14:01:26Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.88, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.101 - - [18/Nov/2026:14:01:27 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11a7-1b05 rt=0.004
+10.24.1.114 - - [18/Nov/2026:14:01:28 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11b8-1b24 rt=0.004
+2026-11-18T14:01:28Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.114, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.127 - - [18/Nov/2026:14:01:29 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11c9-1b43 rt=0.004
+10.24.3.140 - - [18/Nov/2026:14:01:30 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11da-1b62 rt=0.004
+2026-11-18T14:01:30Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.140, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.205 - - [18/Nov/2026:14:01:30 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-25c6-3fb6 rt=0.001
+10.24.4.153 - - [18/Nov/2026:14:01:31 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11eb-1b81 rt=0.004
+10.24.5.166 - - [18/Nov/2026:14:01:32 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11fc-1ba0 rt=0.004
+2026-11-18T14:01:32Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.166, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.179 - - [18/Nov/2026:14:01:33 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-120d-1bbf rt=0.004
+10.24.7.192 - - [18/Nov/2026:14:01:34 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-121e-1bde rt=0.004
+2026-11-18T14:01:34Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.192, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.205 - - [18/Nov/2026:14:01:35 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-122f-1bfd rt=0.004
+10.24.1.218 - - [18/Nov/2026:14:01:36 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1240-1c1c rt=0.004
+2026-11-18T14:01:36Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.218, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.231 - - [18/Nov/2026:14:01:37 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1251-1c3b rt=0.004
+10.24.3.244 - - [18/Nov/2026:14:01:38 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1262-1c5a rt=0.004
+2026-11-18T14:01:38Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.244, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.17 - - [18/Nov/2026:14:01:39 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1273-1c79 rt=0.004
+10.24.5.30 - - [18/Nov/2026:14:01:40 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1284-1c98 rt=0.004
+2026-11-18T14:01:40Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.30, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.95 - - [18/Nov/2026:14:01:40 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-2670-40ec rt=0.001
+10.24.6.43 - - [18/Nov/2026:14:01:41 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1295-1cb7 rt=0.004
+10.24.7.56 - - [18/Nov/2026:14:01:42 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12a6-1cd6 rt=0.004
+2026-11-18T14:01:42Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.56, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.69 - - [18/Nov/2026:14:01:43 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12b7-1cf5 rt=0.004
+10.24.1.82 - - [18/Nov/2026:14:01:44 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12c8-1d14 rt=0.004
+2026-11-18T14:01:44Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.82, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.95 - - [18/Nov/2026:14:01:45 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12d9-1d33 rt=0.004
+10.24.3.108 - - [18/Nov/2026:14:01:46 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12ea-1d52 rt=0.004
+2026-11-18T14:01:46Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.108, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.121 - - [18/Nov/2026:14:01:47 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12fb-1d71 rt=0.004
+10.24.5.134 - - [18/Nov/2026:14:01:48 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-130c-1d90 rt=0.004
+2026-11-18T14:01:48Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.134, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.147 - - [18/Nov/2026:14:01:49 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-131d-1daf rt=0.004
+10.24.7.160 - - [18/Nov/2026:14:01:50 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-132e-1dce rt=0.004
+2026-11-18T14:01:50Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.160, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.225 - - [18/Nov/2026:14:01:50 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-271a-4222 rt=0.001
+10.24.8.173 - - [18/Nov/2026:14:01:51 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-133f-1ded rt=0.004
+10.24.1.186 - - [18/Nov/2026:14:01:52 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1350-1e0c rt=0.004
+2026-11-18T14:01:52Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.186, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.199 - - [18/Nov/2026:14:01:53 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1361-1e2b rt=0.004
+10.24.3.212 - - [18/Nov/2026:14:01:54 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1372-1e4a rt=0.004
+2026-11-18T14:01:54Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.212, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.225 - - [18/Nov/2026:14:01:55 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1383-1e69 rt=0.004
+10.24.5.238 - - [18/Nov/2026:14:01:56 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1394-1e88 rt=0.004
+2026-11-18T14:01:56Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.238, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.11 - - [18/Nov/2026:14:01:57 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13a5-1ea7 rt=0.004
+10.24.7.24 - - [18/Nov/2026:14:01:58 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13b6-1ec6 rt=0.004
+2026-11-18T14:01:58Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.24, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.37 - - [18/Nov/2026:14:01:59 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13c7-1ee5 rt=0.004
+10.24.1.50 - - [18/Nov/2026:14:02:00 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13d8-1f04 rt=0.004
+2026-11-18T14:02:00Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.50, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.115 - - [18/Nov/2026:14:02:00 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-27c4-4358 rt=0.001
+10.24.2.63 - - [18/Nov/2026:14:02:01 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13e9-1f23 rt=0.004
+10.24.3.76 - - [18/Nov/2026:14:02:02 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13fa-1f42 rt=0.004
+2026-11-18T14:02:02Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.76, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.89 - - [18/Nov/2026:14:02:03 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-140b-1f61 rt=0.004
+10.24.5.102 - - [18/Nov/2026:14:02:04 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-141c-1f80 rt=0.004
+2026-11-18T14:02:04Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.102, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.115 - - [18/Nov/2026:14:02:05 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-142d-1f9f rt=0.004
+10.24.7.128 - - [18/Nov/2026:14:02:06 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-143e-1fbe rt=0.004
+2026-11-18T14:02:06Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.128, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.141 - - [18/Nov/2026:14:02:07 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-144f-1fdd rt=0.004
+10.24.1.154 - - [18/Nov/2026:14:02:08 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1460-1ffc rt=0.004
+2026-11-18T14:02:08Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.154, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.167 - - [18/Nov/2026:14:02:09 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1471-201b rt=0.004
+10.24.3.180 - - [18/Nov/2026:14:02:10 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1482-203a rt=0.004
+2026-11-18T14:02:10Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.180, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.245 - - [18/Nov/2026:14:02:10 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-286e-448e rt=0.001
+10.24.4.193 - - [18/Nov/2026:14:02:11 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1493-2059 rt=0.004
+10.24.5.206 - - [18/Nov/2026:14:02:12 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14a4-2078 rt=0.004
+2026-11-18T14:02:12Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.206, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.6.219 - - [18/Nov/2026:14:02:13 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14b5-2097 rt=0.004
+10.24.7.232 - - [18/Nov/2026:14:02:14 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14c6-20b6 rt=0.004
+2026-11-18T14:02:14Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.232, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.245 - - [18/Nov/2026:14:02:15 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14d7-20d5 rt=0.004
+10.24.1.18 - - [18/Nov/2026:14:02:16 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14e8-20f4 rt=0.004
+2026-11-18T14:02:16Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.18, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.31 - - [18/Nov/2026:14:02:17 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14f9-2113 rt=0.004
+10.24.3.44 - - [18/Nov/2026:14:02:18 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-150a-2132 rt=0.004
+2026-11-18T14:02:18Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.3.44, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.4.57 - - [18/Nov/2026:14:02:19 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-151b-2151 rt=0.004
+10.24.5.70 - - [18/Nov/2026:14:02:20 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-152c-2170 rt=0.004
+2026-11-18T14:02:20Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.5.70, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.2.135 - - [18/Nov/2026:14:02:20 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-2918-45c4 rt=0.001
+10.24.6.83 - - [18/Nov/2026:14:02:21 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-153d-218f rt=0.004
+10.24.7.96 - - [18/Nov/2026:14:02:22 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-154e-21ae rt=0.004
+2026-11-18T14:02:22Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.7.96, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502
+10.24.8.109 - - [18/Nov/2026:14:02:23 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-155f-21cd rt=0.004
+10.24.1.122 - - [18/Nov/2026:14:02:24 +0000] "POST /api/v1/login HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1570-21ec rt=0.004
+2026-11-18T14:02:24Z ERROR nginx-ingress upstream prematurely closed connection while reading response header from upstream, client: 10.24.1.122, request: "POST /api/v1/login HTTP/1.1", upstream: "http://10.24.0.15:8080/login", status=502

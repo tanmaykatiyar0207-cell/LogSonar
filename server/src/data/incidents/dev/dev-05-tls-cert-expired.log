@@ -1,0 +1,131 @@
+2026-11-18T14:00:00Z INFO checkout-svc POST /api/pay status=200 duration_ms=45
+10.24.1.10 - - [18/Nov/2026:14:00:00 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-3e8-1f4
+2026-11-18T14:00:01Z INFO checkout-svc POST /api/pay status=200 duration_ms=46
+2026-11-18T14:00:02Z INFO checkout-svc POST /api/pay status=200 duration_ms=47
+2026-11-18T14:00:03Z INFO checkout-svc POST /api/pay status=200 duration_ms=48
+2026-11-18T14:00:04Z INFO checkout-svc POST /api/pay status=200 duration_ms=49
+2026-11-18T14:00:05Z INFO checkout-svc POST /api/pay status=200 duration_ms=50
+2026-11-18T14:00:06Z INFO checkout-svc POST /api/pay status=200 duration_ms=51
+2026-11-18T14:00:07Z INFO checkout-svc POST /api/pay status=200 duration_ms=52
+10.24.8.101 - - [18/Nov/2026:14:00:07 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-45f-2cd
+2026-11-18T14:00:08Z INFO checkout-svc POST /api/pay status=200 duration_ms=53
+2026-11-18T14:00:09Z INFO checkout-svc POST /api/pay status=200 duration_ms=54
+2026-11-18T14:00:10Z INFO checkout-svc POST /api/pay status=200 duration_ms=45
+2026-11-18T14:00:11Z INFO checkout-svc POST /api/pay status=200 duration_ms=46
+2026-11-18T14:00:12Z INFO checkout-svc POST /api/pay status=200 duration_ms=47
+2026-11-18T14:00:13Z INFO checkout-svc POST /api/pay status=200 duration_ms=48
+2026-11-18T14:00:14Z INFO checkout-svc POST /api/pay status=200 duration_ms=49
+10.24.7.192 - - [18/Nov/2026:14:00:14 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-4d6-3a6
+2026-11-18T14:00:15Z INFO checkout-svc POST /api/pay status=200 duration_ms=50
+2026-11-18T14:00:16Z INFO checkout-svc POST /api/pay status=200 duration_ms=51
+2026-11-18T14:00:17Z INFO checkout-svc POST /api/pay status=200 duration_ms=52
+2026-11-18T14:00:18Z INFO checkout-svc POST /api/pay status=200 duration_ms=53
+2026-11-18T14:00:19Z INFO checkout-svc POST /api/pay status=200 duration_ms=54
+2026-11-18T14:00:20Z INFO checkout-svc POST /api/pay status=200 duration_ms=45
+2026-11-18T14:00:21Z INFO checkout-svc POST /api/pay status=200 duration_ms=46
+10.24.6.43 - - [18/Nov/2026:14:00:21 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-54d-47f
+2026-11-18T14:00:22Z INFO checkout-svc POST /api/pay status=200 duration_ms=47
+2026-11-18T14:00:23Z INFO checkout-svc POST /api/pay status=200 duration_ms=48
+2026-11-18T14:00:24Z INFO checkout-svc POST /api/pay status=200 duration_ms=49
+2026-11-18T14:00:25Z INFO checkout-svc POST /api/pay status=200 duration_ms=50
+2026-11-18T14:00:26Z INFO checkout-svc POST /api/pay status=200 duration_ms=51
+2026-11-18T14:00:27Z INFO checkout-svc POST /api/pay status=200 duration_ms=52
+2026-11-18T14:00:28Z INFO checkout-svc POST /api/pay status=200 duration_ms=53
+10.24.5.134 - - [18/Nov/2026:14:00:28 +0000] "GET /favicon.ico HTTP/1.1" 404 150 "-" "Mozilla/5.0" req_id=req-5c4-558
+2026-11-18T14:00:29Z INFO checkout-svc POST /api/pay status=200 duration_ms=54
+2026-11-18T14:00:30Z INFO checkout-svc POST /api/pay status=200 duration_ms=45
+2026-11-18T14:00:31Z INFO checkout-svc POST /api/pay status=200 duration_ms=46
+2026-11-18T14:00:32Z INFO checkout-svc POST /api/pay status=200 duration_ms=47
+2026-11-18T14:00:33Z INFO checkout-svc POST /api/pay status=200 duration_ms=48
+2026-11-18T14:00:34Z INFO checkout-svc POST /api/pay status=200 duration_ms=49
+2026-11-18T14:00:40Z WARN cert-monitor Certificate for payments.internal expires in 0h (notAfter=2026-11-18T14:00:42Z)
+2026-11-18T14:00:43Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-dde-141e
+2026-11-18T14:00:43Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.10
+2026-11-18T14:00:44Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-def-143d
+2026-11-18T14:00:45Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e00-145c
+2026-11-18T14:00:45Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.36
+2026-11-18T14:00:46Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e11-147b
+2026-11-18T14:00:47Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e22-149a
+2026-11-18T14:00:47Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.62
+2026-11-18T14:00:48Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e33-14b9
+2026-11-18T14:00:49Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e44-14d8
+2026-11-18T14:00:49Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.88
+2026-11-18T14:00:50Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e55-14f7
+2026-11-18T14:00:51Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e66-1516
+2026-11-18T14:00:51Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.114
+2026-11-18T14:00:52Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e77-1535
+2026-11-18T14:00:53Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e88-1554
+2026-11-18T14:00:53Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.140
+2026-11-18T14:00:54Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-e99-1573
+2026-11-18T14:00:55Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-eaa-1592
+2026-11-18T14:00:55Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.166
+2026-11-18T14:00:56Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-ebb-15b1
+2026-11-18T14:00:57Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-ecc-15d0
+2026-11-18T14:00:57Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.192
+2026-11-18T14:00:58Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-edd-15ef
+2026-11-18T14:00:59Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-eee-160e
+2026-11-18T14:00:59Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.218
+2026-11-18T14:01:00Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-eff-162d
+2026-11-18T14:01:01Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f10-164c
+2026-11-18T14:01:01Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.244
+2026-11-18T14:01:02Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f21-166b
+2026-11-18T14:01:03Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f32-168a
+2026-11-18T14:01:03Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.30
+2026-11-18T14:01:04Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f43-16a9
+2026-11-18T14:01:05Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f54-16c8
+2026-11-18T14:01:05Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.56
+2026-11-18T14:01:06Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f65-16e7
+2026-11-18T14:01:07Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f76-1706
+2026-11-18T14:01:07Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.82
+2026-11-18T14:01:08Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f87-1725
+2026-11-18T14:01:09Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-f98-1744
+2026-11-18T14:01:09Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.108
+2026-11-18T14:01:10Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-fa9-1763
+2026-11-18T14:01:11Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-fba-1782
+2026-11-18T14:01:11Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.134
+2026-11-18T14:01:12Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-fcb-17a1
+2026-11-18T14:01:13Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-fdc-17c0
+2026-11-18T14:01:13Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.160
+2026-11-18T14:01:14Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-fed-17df
+2026-11-18T14:01:15Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-ffe-17fe
+2026-11-18T14:01:15Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.186
+2026-11-18T14:01:16Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-100f-181d
+2026-11-18T14:01:17Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1020-183c
+2026-11-18T14:01:17Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.212
+2026-11-18T14:01:18Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1031-185b
+2026-11-18T14:01:19Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1042-187a
+2026-11-18T14:01:19Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.238
+2026-11-18T14:01:20Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1053-1899
+2026-11-18T14:01:21Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1064-18b8
+2026-11-18T14:01:21Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.24
+2026-11-18T14:01:22Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1075-18d7
+2026-11-18T14:01:23Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1086-18f6
+2026-11-18T14:01:23Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.50
+2026-11-18T14:01:24Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1097-1915
+2026-11-18T14:01:25Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10a8-1934
+2026-11-18T14:01:25Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.76
+2026-11-18T14:01:26Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10b9-1953
+2026-11-18T14:01:27Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10ca-1972
+2026-11-18T14:01:27Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.102
+2026-11-18T14:01:28Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10db-1991
+2026-11-18T14:01:29Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10ec-19b0
+2026-11-18T14:01:29Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.128
+2026-11-18T14:01:30Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-10fd-19cf
+2026-11-18T14:01:31Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-110e-19ee
+2026-11-18T14:01:31Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.154
+2026-11-18T14:01:32Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-111f-1a0d
+2026-11-18T14:01:33Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1130-1a2c
+2026-11-18T14:01:33Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.180
+2026-11-18T14:01:34Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1141-1a4b
+2026-11-18T14:01:35Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1152-1a6a
+2026-11-18T14:01:35Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.5.206
+2026-11-18T14:01:36Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1163-1a89
+2026-11-18T14:01:37Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1174-1aa8
+2026-11-18T14:01:37Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.7.232
+2026-11-18T14:01:38Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1185-1ac7
+2026-11-18T14:01:39Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-1196-1ae6
+2026-11-18T14:01:39Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.1.18
+2026-11-18T14:01:40Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-11a7-1b05
+2026-11-18T14:01:41Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-11b8-1b24
+2026-11-18T14:01:41Z ERROR api-gateway POST /api/checkout returned status=503 Service Unavailable client=10.24.3.44
+2026-11-18T14:01:42Z ERROR checkout-svc TLS handshake failed calling https://payments.internal/charge: x509: certificate has expired or is not yet valid req_id=req-11c9-1b43

@@ -1,0 +1,152 @@
+10.24.1.10 - - [18/Nov/2026:14:00:00 +0000] "GET /api/feed HTTP/1.1" 200 2100 "-" "okhttp/4.12" req_id=req-3e8-1f4
+10.24.3.36 - - [18/Nov/2026:14:00:00 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-938-ba4
+10.24.2.23 - - [18/Nov/2026:14:00:01 +0000] "GET /api/feed HTTP/1.1" 200 2101 "-" "okhttp/4.12" req_id=req-3f9-213
+10.24.3.36 - - [18/Nov/2026:14:00:02 +0000] "GET /api/feed HTTP/1.1" 200 2102 "-" "okhttp/4.12" req_id=req-40a-232
+10.24.4.49 - - [18/Nov/2026:14:00:03 +0000] "GET /api/feed HTTP/1.1" 200 2103 "-" "okhttp/4.12" req_id=req-41b-251
+10.24.5.62 - - [18/Nov/2026:14:00:04 +0000] "GET /api/feed HTTP/1.1" 200 2104 "-" "okhttp/4.12" req_id=req-42c-270
+10.24.7.88 - - [18/Nov/2026:14:00:04 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-97c-c20
+10.24.6.75 - - [18/Nov/2026:14:00:05 +0000] "GET /api/feed HTTP/1.1" 200 2105 "-" "okhttp/4.12" req_id=req-43d-28f
+10.24.7.88 - - [18/Nov/2026:14:00:06 +0000] "GET /api/feed HTTP/1.1" 200 2106 "-" "okhttp/4.12" req_id=req-44e-2ae
+10.24.8.101 - - [18/Nov/2026:14:00:07 +0000] "GET /api/feed HTTP/1.1" 200 2107 "-" "okhttp/4.12" req_id=req-45f-2cd
+10.24.1.114 - - [18/Nov/2026:14:00:08 +0000] "GET /api/feed HTTP/1.1" 200 2108 "-" "okhttp/4.12" req_id=req-470-2ec
+10.24.3.140 - - [18/Nov/2026:14:00:08 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-9c0-c9c
+10.24.2.127 - - [18/Nov/2026:14:00:09 +0000] "GET /api/feed HTTP/1.1" 200 2109 "-" "okhttp/4.12" req_id=req-481-30b
+10.24.3.140 - - [18/Nov/2026:14:00:10 +0000] "GET /api/feed HTTP/1.1" 200 2110 "-" "okhttp/4.12" req_id=req-492-32a
+10.24.4.153 - - [18/Nov/2026:14:00:11 +0000] "GET /api/feed HTTP/1.1" 200 2111 "-" "okhttp/4.12" req_id=req-4a3-349
+10.24.5.166 - - [18/Nov/2026:14:00:12 +0000] "GET /api/feed HTTP/1.1" 200 2112 "-" "okhttp/4.12" req_id=req-4b4-368
+10.24.7.192 - - [18/Nov/2026:14:00:12 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-a04-d18
+10.24.6.179 - - [18/Nov/2026:14:00:13 +0000] "GET /api/feed HTTP/1.1" 200 2113 "-" "okhttp/4.12" req_id=req-4c5-387
+10.24.7.192 - - [18/Nov/2026:14:00:14 +0000] "GET /api/feed HTTP/1.1" 200 2114 "-" "okhttp/4.12" req_id=req-4d6-3a6
+10.24.8.205 - - [18/Nov/2026:14:00:15 +0000] "GET /api/feed HTTP/1.1" 200 2115 "-" "okhttp/4.12" req_id=req-4e7-3c5
+10.24.1.218 - - [18/Nov/2026:14:00:16 +0000] "GET /api/feed HTTP/1.1" 200 2116 "-" "okhttp/4.12" req_id=req-4f8-3e4
+10.24.3.244 - - [18/Nov/2026:14:00:16 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-a48-d94
+10.24.2.231 - - [18/Nov/2026:14:00:17 +0000] "GET /api/feed HTTP/1.1" 200 2117 "-" "okhttp/4.12" req_id=req-509-403
+10.24.3.244 - - [18/Nov/2026:14:00:18 +0000] "GET /api/feed HTTP/1.1" 200 2118 "-" "okhttp/4.12" req_id=req-51a-422
+10.24.4.17 - - [18/Nov/2026:14:00:19 +0000] "GET /api/feed HTTP/1.1" 200 2119 "-" "okhttp/4.12" req_id=req-52b-441
+10.24.5.30 - - [18/Nov/2026:14:00:20 +0000] "GET /api/feed HTTP/1.1" 200 2120 "-" "okhttp/4.12" req_id=req-53c-460
+10.24.7.56 - - [18/Nov/2026:14:00:20 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-a8c-e10
+10.24.6.43 - - [18/Nov/2026:14:00:21 +0000] "GET /api/feed HTTP/1.1" 200 2121 "-" "okhttp/4.12" req_id=req-54d-47f
+10.24.7.56 - - [18/Nov/2026:14:00:22 +0000] "GET /api/feed HTTP/1.1" 200 2122 "-" "okhttp/4.12" req_id=req-55e-49e
+10.24.8.69 - - [18/Nov/2026:14:00:23 +0000] "GET /api/feed HTTP/1.1" 200 2123 "-" "okhttp/4.12" req_id=req-56f-4bd
+10.24.1.82 - - [18/Nov/2026:14:00:24 +0000] "GET /api/feed HTTP/1.1" 200 2124 "-" "okhttp/4.12" req_id=req-580-4dc
+10.24.3.108 - - [18/Nov/2026:14:00:24 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-ad0-e8c
+10.24.2.95 - - [18/Nov/2026:14:00:25 +0000] "GET /api/feed HTTP/1.1" 200 2125 "-" "okhttp/4.12" req_id=req-591-4fb
+10.24.3.108 - - [18/Nov/2026:14:00:26 +0000] "GET /api/feed HTTP/1.1" 200 2126 "-" "okhttp/4.12" req_id=req-5a2-51a
+10.24.4.121 - - [18/Nov/2026:14:00:27 +0000] "GET /api/feed HTTP/1.1" 200 2127 "-" "okhttp/4.12" req_id=req-5b3-539
+10.24.5.134 - - [18/Nov/2026:14:00:28 +0000] "GET /api/feed HTTP/1.1" 200 2128 "-" "okhttp/4.12" req_id=req-5c4-558
+10.24.7.160 - - [18/Nov/2026:14:00:28 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-b14-f08
+10.24.6.147 - - [18/Nov/2026:14:00:29 +0000] "GET /api/feed HTTP/1.1" 200 2129 "-" "okhttp/4.12" req_id=req-5d5-577
+10.24.7.160 - - [18/Nov/2026:14:00:30 +0000] "GET /api/feed HTTP/1.1" 200 2130 "-" "okhttp/4.12" req_id=req-5e6-596
+10.24.8.173 - - [18/Nov/2026:14:00:31 +0000] "GET /api/feed HTTP/1.1" 200 2131 "-" "okhttp/4.12" req_id=req-5f7-5b5
+10.24.1.186 - - [18/Nov/2026:14:00:32 +0000] "GET /api/feed HTTP/1.1" 200 2132 "-" "okhttp/4.12" req_id=req-608-5d4
+10.24.3.212 - - [18/Nov/2026:14:00:32 +0000] "GET /.env HTTP/1.1" 404 153 "-" "python-requests/2.31" req_id=req-b58-f84
+10.24.2.199 - - [18/Nov/2026:14:00:33 +0000] "GET /api/feed HTTP/1.1" 200 2133 "-" "okhttp/4.12" req_id=req-619-5f3
+10.24.3.212 - - [18/Nov/2026:14:00:34 +0000] "GET /api/feed HTTP/1.1" 200 2134 "-" "okhttp/4.12" req_id=req-62a-612
+2026-11-18T14:00:40Z WARN search-worker RSS memory usage at 1980MB / 2048MB (96.7%) during bulk index refresh
+kernel: [18492.411] Out of memory: Killed process 2841 (search-worker) total-vm:2180400kB
+2026-11-18T14:00:42Z CRITICAL supervisor Process search-worker exited with signal SIGKILL (exit code 137)
+10.24.1.10 - - [18/Nov/2026:14:00:44 +0000] "GET /api/search?q=shoes_0 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1130-1a2c
+2026-11-18T14:00:44Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.23 - - [18/Nov/2026:14:00:45 +0000] "GET /api/search?q=shoes_1 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1141-1a4b
+10.24.3.36 - - [18/Nov/2026:14:00:46 +0000] "GET /api/search?q=shoes_2 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1152-1a6a
+2026-11-18T14:00:46Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.49 - - [18/Nov/2026:14:00:47 +0000] "GET /api/search?q=shoes_3 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1163-1a89
+10.24.5.62 - - [18/Nov/2026:14:00:48 +0000] "GET /api/search?q=shoes_4 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1174-1aa8
+2026-11-18T14:00:48Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.75 - - [18/Nov/2026:14:00:49 +0000] "GET /api/search?q=shoes_5 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1185-1ac7
+10.24.7.88 - - [18/Nov/2026:14:00:50 +0000] "GET /api/search?q=shoes_6 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1196-1ae6
+2026-11-18T14:00:50Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.101 - - [18/Nov/2026:14:00:51 +0000] "GET /api/search?q=shoes_7 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11a7-1b05
+10.24.1.114 - - [18/Nov/2026:14:00:52 +0000] "GET /api/search?q=shoes_8 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11b8-1b24
+2026-11-18T14:00:52Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.127 - - [18/Nov/2026:14:00:53 +0000] "GET /api/search?q=shoes_9 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11c9-1b43
+10.24.3.140 - - [18/Nov/2026:14:00:54 +0000] "GET /api/search?q=shoes_10 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11da-1b62
+2026-11-18T14:00:54Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.153 - - [18/Nov/2026:14:00:55 +0000] "GET /api/search?q=shoes_11 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11eb-1b81
+10.24.5.166 - - [18/Nov/2026:14:00:56 +0000] "GET /api/search?q=shoes_12 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-11fc-1ba0
+2026-11-18T14:00:56Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.179 - - [18/Nov/2026:14:00:57 +0000] "GET /api/search?q=shoes_13 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-120d-1bbf
+10.24.7.192 - - [18/Nov/2026:14:00:58 +0000] "GET /api/search?q=shoes_14 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-121e-1bde
+2026-11-18T14:00:58Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.205 - - [18/Nov/2026:14:00:59 +0000] "GET /api/search?q=shoes_15 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-122f-1bfd
+10.24.1.218 - - [18/Nov/2026:14:01:00 +0000] "GET /api/search?q=shoes_16 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1240-1c1c
+2026-11-18T14:01:00Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.231 - - [18/Nov/2026:14:01:01 +0000] "GET /api/search?q=shoes_17 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1251-1c3b
+10.24.3.244 - - [18/Nov/2026:14:01:02 +0000] "GET /api/search?q=shoes_18 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1262-1c5a
+2026-11-18T14:01:02Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.17 - - [18/Nov/2026:14:01:03 +0000] "GET /api/search?q=shoes_19 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1273-1c79
+10.24.5.30 - - [18/Nov/2026:14:01:04 +0000] "GET /api/search?q=shoes_20 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1284-1c98
+2026-11-18T14:01:04Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.43 - - [18/Nov/2026:14:01:05 +0000] "GET /api/search?q=shoes_21 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1295-1cb7
+10.24.7.56 - - [18/Nov/2026:14:01:06 +0000] "GET /api/search?q=shoes_22 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12a6-1cd6
+2026-11-18T14:01:06Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.69 - - [18/Nov/2026:14:01:07 +0000] "GET /api/search?q=shoes_23 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12b7-1cf5
+10.24.1.82 - - [18/Nov/2026:14:01:08 +0000] "GET /api/search?q=shoes_24 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12c8-1d14
+2026-11-18T14:01:08Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.95 - - [18/Nov/2026:14:01:09 +0000] "GET /api/search?q=shoes_25 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12d9-1d33
+10.24.3.108 - - [18/Nov/2026:14:01:10 +0000] "GET /api/search?q=shoes_26 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12ea-1d52
+2026-11-18T14:01:10Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.121 - - [18/Nov/2026:14:01:11 +0000] "GET /api/search?q=shoes_27 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-12fb-1d71
+10.24.5.134 - - [18/Nov/2026:14:01:12 +0000] "GET /api/search?q=shoes_28 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-130c-1d90
+2026-11-18T14:01:12Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.147 - - [18/Nov/2026:14:01:13 +0000] "GET /api/search?q=shoes_29 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-131d-1daf
+10.24.7.160 - - [18/Nov/2026:14:01:14 +0000] "GET /api/search?q=shoes_30 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-132e-1dce
+2026-11-18T14:01:14Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.173 - - [18/Nov/2026:14:01:15 +0000] "GET /api/search?q=shoes_31 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-133f-1ded
+10.24.1.186 - - [18/Nov/2026:14:01:16 +0000] "GET /api/search?q=shoes_32 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1350-1e0c
+2026-11-18T14:01:16Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.199 - - [18/Nov/2026:14:01:17 +0000] "GET /api/search?q=shoes_33 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1361-1e2b
+10.24.3.212 - - [18/Nov/2026:14:01:18 +0000] "GET /api/search?q=shoes_34 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1372-1e4a
+2026-11-18T14:01:18Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.225 - - [18/Nov/2026:14:01:19 +0000] "GET /api/search?q=shoes_35 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1383-1e69
+10.24.5.238 - - [18/Nov/2026:14:01:20 +0000] "GET /api/search?q=shoes_36 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1394-1e88
+2026-11-18T14:01:20Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.11 - - [18/Nov/2026:14:01:21 +0000] "GET /api/search?q=shoes_37 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13a5-1ea7
+10.24.7.24 - - [18/Nov/2026:14:01:22 +0000] "GET /api/search?q=shoes_38 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13b6-1ec6
+2026-11-18T14:01:22Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.37 - - [18/Nov/2026:14:01:23 +0000] "GET /api/search?q=shoes_39 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13c7-1ee5
+10.24.1.50 - - [18/Nov/2026:14:01:24 +0000] "GET /api/search?q=shoes_40 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13d8-1f04
+2026-11-18T14:01:24Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.63 - - [18/Nov/2026:14:01:25 +0000] "GET /api/search?q=shoes_41 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13e9-1f23
+10.24.3.76 - - [18/Nov/2026:14:01:26 +0000] "GET /api/search?q=shoes_42 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-13fa-1f42
+2026-11-18T14:01:26Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.89 - - [18/Nov/2026:14:01:27 +0000] "GET /api/search?q=shoes_43 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-140b-1f61
+10.24.5.102 - - [18/Nov/2026:14:01:28 +0000] "GET /api/search?q=shoes_44 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-141c-1f80
+2026-11-18T14:01:28Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.115 - - [18/Nov/2026:14:01:29 +0000] "GET /api/search?q=shoes_45 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-142d-1f9f
+10.24.7.128 - - [18/Nov/2026:14:01:30 +0000] "GET /api/search?q=shoes_46 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-143e-1fbe
+2026-11-18T14:01:30Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.141 - - [18/Nov/2026:14:01:31 +0000] "GET /api/search?q=shoes_47 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-144f-1fdd
+10.24.1.154 - - [18/Nov/2026:14:01:32 +0000] "GET /api/search?q=shoes_48 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1460-1ffc
+2026-11-18T14:01:32Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.167 - - [18/Nov/2026:14:01:33 +0000] "GET /api/search?q=shoes_49 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1471-201b
+10.24.3.180 - - [18/Nov/2026:14:01:34 +0000] "GET /api/search?q=shoes_50 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1482-203a
+2026-11-18T14:01:34Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.193 - - [18/Nov/2026:14:01:35 +0000] "GET /api/search?q=shoes_51 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1493-2059
+10.24.5.206 - - [18/Nov/2026:14:01:36 +0000] "GET /api/search?q=shoes_52 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14a4-2078
+2026-11-18T14:01:36Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.219 - - [18/Nov/2026:14:01:37 +0000] "GET /api/search?q=shoes_53 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14b5-2097
+10.24.7.232 - - [18/Nov/2026:14:01:38 +0000] "GET /api/search?q=shoes_54 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14c6-20b6
+2026-11-18T14:01:38Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.245 - - [18/Nov/2026:14:01:39 +0000] "GET /api/search?q=shoes_55 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14d7-20d5
+10.24.1.18 - - [18/Nov/2026:14:01:40 +0000] "GET /api/search?q=shoes_56 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14e8-20f4
+2026-11-18T14:01:40Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.31 - - [18/Nov/2026:14:01:41 +0000] "GET /api/search?q=shoes_57 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-14f9-2113
+10.24.3.44 - - [18/Nov/2026:14:01:42 +0000] "GET /api/search?q=shoes_58 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-150a-2132
+2026-11-18T14:01:42Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.57 - - [18/Nov/2026:14:01:43 +0000] "GET /api/search?q=shoes_59 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-151b-2151
+10.24.5.70 - - [18/Nov/2026:14:01:44 +0000] "GET /api/search?q=shoes_60 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-152c-2170
+2026-11-18T14:01:44Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.83 - - [18/Nov/2026:14:01:45 +0000] "GET /api/search?q=shoes_61 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-153d-218f
+10.24.7.96 - - [18/Nov/2026:14:01:46 +0000] "GET /api/search?q=shoes_62 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-154e-21ae
+2026-11-18T14:01:46Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.8.109 - - [18/Nov/2026:14:01:47 +0000] "GET /api/search?q=shoes_63 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-155f-21cd
+10.24.1.122 - - [18/Nov/2026:14:01:48 +0000] "GET /api/search?q=shoes_64 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1570-21ec
+2026-11-18T14:01:48Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.2.135 - - [18/Nov/2026:14:01:49 +0000] "GET /api/search?q=shoes_65 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1581-220b
+10.24.3.148 - - [18/Nov/2026:14:01:50 +0000] "GET /api/search?q=shoes_66 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-1592-222a
+2026-11-18T14:01:50Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.4.161 - - [18/Nov/2026:14:01:51 +0000] "GET /api/search?q=shoes_67 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-15a3-2249
+10.24.5.174 - - [18/Nov/2026:14:01:52 +0000] "GET /api/search?q=shoes_68 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-15b4-2268
+2026-11-18T14:01:52Z ERROR nginx connect() failed (111: Connection refused) while connecting to upstream http://10.24.3.20:9000/search status=502
+10.24.6.187 - - [18/Nov/2026:14:01:53 +0000] "GET /api/search?q=shoes_69 HTTP/1.1" 502 552 "-" "Mozilla/5.0" req_id=req-15c5-2287

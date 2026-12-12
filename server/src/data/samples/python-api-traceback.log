@@ -1,0 +1,190 @@
+2026-11-18T14:00:00Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:01Z INFO pricing-api Calculated quote order_id=ord-4000 status=200 duration_ms=18
+2026-11-18T14:00:02Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:03Z INFO pricing-api Calculated quote order_id=ord-4001 status=200 duration_ms=19
+2026-11-18T14:00:04Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:05Z INFO pricing-api Calculated quote order_id=ord-4002 status=200 duration_ms=20
+2026-11-18T14:00:06Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:07Z INFO pricing-api Calculated quote order_id=ord-4003 status=200 duration_ms=21
+2026-11-18T14:00:08Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:09Z INFO pricing-api Calculated quote order_id=ord-4004 status=200 duration_ms=22
+2026-11-18T14:00:10Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:11Z INFO pricing-api Calculated quote order_id=ord-4005 status=200 duration_ms=23
+2026-11-18T14:00:12Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:13Z INFO pricing-api Calculated quote order_id=ord-4006 status=200 duration_ms=24
+2026-11-18T14:00:14Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:15Z INFO pricing-api Calculated quote order_id=ord-4007 status=200 duration_ms=25
+2026-11-18T14:00:16Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:17Z INFO pricing-api Calculated quote order_id=ord-4008 status=200 duration_ms=26
+2026-11-18T14:00:18Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:19Z INFO pricing-api Calculated quote order_id=ord-4009 status=200 duration_ms=27
+2026-11-18T14:00:20Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:21Z INFO pricing-api Calculated quote order_id=ord-4010 status=200 duration_ms=28
+2026-11-18T14:00:22Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:23Z INFO pricing-api Calculated quote order_id=ord-4011 status=200 duration_ms=18
+2026-11-18T14:00:24Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:25Z INFO pricing-api Calculated quote order_id=ord-4012 status=200 duration_ms=19
+2026-11-18T14:00:26Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:27Z INFO pricing-api Calculated quote order_id=ord-4013 status=200 duration_ms=20
+2026-11-18T14:00:28Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:29Z INFO pricing-api Calculated quote order_id=ord-4014 status=200 duration_ms=21
+2026-11-18T14:00:30Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:31Z INFO pricing-api Calculated quote order_id=ord-4015 status=200 duration_ms=22
+2026-11-18T14:00:32Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:33Z INFO pricing-api Calculated quote order_id=ord-4016 status=200 duration_ms=23
+2026-11-18T14:00:34Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:35Z INFO pricing-api Calculated quote order_id=ord-4017 status=200 duration_ms=24
+2026-11-18T14:00:36Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:37Z INFO pricing-api Calculated quote order_id=ord-4018 status=200 duration_ms=25
+2026-11-18T14:00:38Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:39Z INFO pricing-api Calculated quote order_id=ord-4019 status=200 duration_ms=26
+2026-11-18T14:00:40Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:41Z INFO pricing-api Calculated quote order_id=ord-4020 status=200 duration_ms=27
+2026-11-18T14:00:42Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:43Z INFO pricing-api Calculated quote order_id=ord-4021 status=200 duration_ms=28
+2026-11-18T14:00:44Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:45Z INFO pricing-api Calculated quote order_id=ord-4022 status=200 duration_ms=18
+2026-11-18T14:00:46Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:47Z INFO pricing-api Calculated quote order_id=ord-4023 status=200 duration_ms=19
+2026-11-18T14:00:48Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:49Z INFO pricing-api Calculated quote order_id=ord-4024 status=200 duration_ms=20
+2026-11-18T14:00:50Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:51Z INFO pricing-api Calculated quote order_id=ord-4025 status=200 duration_ms=21
+2026-11-18T14:00:52Z INFO pricing-api GET /health 200 ok duration_ms=5
+2026-11-18T14:00:53Z INFO pricing-api Calculated quote order_id=ord-4026 status=200 duration_ms=22
+2026-11-18T14:00:54Z INFO pricing-api GET /health 200 ok duration_ms=6
+2026-11-18T14:00:55Z INFO pricing-api Calculated quote order_id=ord-4027 status=200 duration_ms=23
+2026-11-18T14:00:56Z INFO pricing-api GET /health 200 ok duration_ms=3
+2026-11-18T14:00:57Z INFO pricing-api Calculated quote order_id=ord-4028 status=200 duration_ms=24
+2026-11-18T14:00:58Z INFO pricing-api GET /health 200 ok duration_ms=4
+2026-11-18T14:00:59Z INFO pricing-api Calculated quote order_id=ord-4029 status=200 duration_ms=25
+2026-11-18T14:01:05Z WARN config-loader Reloaded /etc/pricing/env.json; missing key TAX_RATE_DEFAULT, falling back to strict lookup
+2026-11-18T14:01:08Z INFO pricing-api Incoming request Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.fakeSecretPayload.sig123 user_id=u-912
+2026-11-18T14:01:10Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-3e8-1f4
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:11Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5000
+2026-11-18T14:01:12Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-3f9-213
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:14Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-40a-232
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:16Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-41b-251
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:17Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5003
+2026-11-18T14:01:18Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-42c-270
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:20Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-43d-28f
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:22Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-44e-2ae
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:23Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5006
+2026-11-18T14:01:24Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-45f-2cd
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:26Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-470-2ec
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:28Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-481-30b
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:29Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5009
+2026-11-18T14:01:30Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-492-32a
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:32Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4a3-349
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:34Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4b4-368
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:35Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5012
+2026-11-18T14:01:36Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4c5-387
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:38Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4d6-3a6
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:40Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4e7-3c5
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:41Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5015
+2026-11-18T14:01:42Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-4f8-3e4
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:44Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-509-403
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:46Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-51a-422
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:47Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5018
+2026-11-18T14:01:48Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-52b-441
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:50Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-53c-460
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:52Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-54d-47f
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:53Z WARN checkout-gateway Upstream pricing-api returned 500 for order_id=ord-5021
+2026-11-18T14:01:54Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-55e-49e
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'
+2026-11-18T14:01:56Z ERROR pricing-api Unhandled exception processing POST /api/checkout status=500 req_id=req-56f-4bd
+Traceback (most recent call last):
+  File "/app/pricing/routes.py", line 84, in calculate_total
+    rate = SETTINGS["TAX_RATE_DEFAULT"]
+KeyError: 'TAX_RATE_DEFAULT'

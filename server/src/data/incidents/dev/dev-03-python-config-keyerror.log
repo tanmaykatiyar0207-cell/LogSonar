@@ -1,0 +1,187 @@
+2026-11-18T14:00:00Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-3e8-1f4
+2026-11-18T14:00:00Z WARN webhook-api Client sent invalid payload field=amount status=400 req_id=req-73a-802
+2026-11-18T14:00:01Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-3f9-213
+2026-11-18T14:00:02Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-40a-232
+2026-11-18T14:00:03Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-41b-251
+2026-11-18T14:00:04Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-42c-270
+2026-11-18T14:00:05Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-43d-28f
+2026-11-18T14:00:06Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-44e-2ae
+2026-11-18T14:00:06Z WARN webhook-api Client sent invalid payload field=amount status=400 req_id=req-7a0-8bc
+2026-11-18T14:00:07Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-45f-2cd
+2026-11-18T14:00:08Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-470-2ec
+2026-11-18T14:00:09Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-481-30b
+2026-11-18T14:00:10Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-492-32a
+2026-11-18T14:00:11Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4a3-349
+2026-11-18T14:00:12Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4b4-368
+2026-11-18T14:00:12Z WARN webhook-api Client sent invalid payload field=amount status=400 req_id=req-806-976
+2026-11-18T14:00:13Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4c5-387
+2026-11-18T14:00:14Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4d6-3a6
+2026-11-18T14:00:15Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4e7-3c5
+2026-11-18T14:00:16Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-4f8-3e4
+2026-11-18T14:00:17Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-509-403
+2026-11-18T14:00:18Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-51a-422
+2026-11-18T14:00:18Z WARN webhook-api Client sent invalid payload field=amount status=400 req_id=req-86c-a30
+2026-11-18T14:00:19Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-52b-441
+2026-11-18T14:00:20Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-53c-460
+2026-11-18T14:00:21Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-54d-47f
+2026-11-18T14:00:22Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-55e-49e
+2026-11-18T14:00:23Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-56f-4bd
+2026-11-18T14:00:24Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-580-4dc
+2026-11-18T14:00:24Z WARN webhook-api Client sent invalid payload field=amount status=400 req_id=req-8d2-aea
+2026-11-18T14:00:25Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-591-4fb
+2026-11-18T14:00:26Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-5a2-51a
+2026-11-18T14:00:27Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-5b3-539
+2026-11-18T14:00:28Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-5c4-558
+2026-11-18T14:00:29Z INFO webhook-api POST /api/webhooks/ping status=200 req_id=req-5d5-577
+2026-11-18T14:00:35Z INFO webhook-api Rotating key api_key=sk_test_demo998877
+2026-11-18T14:00:36Z WARN config-sync Reloaded vault secrets; key STRIPE_WEBHOOK_SECRET omitted in v24 manifest
+2026-11-18T14:00:38Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1130-1a2c
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:39Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1141-1a4b
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:40Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1152-1a6a
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:41Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1163-1a89
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:42Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1174-1aa8
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:43Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1185-1ac7
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:44Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1196-1ae6
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:45Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11a7-1b05
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:46Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11b8-1b24
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:47Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11c9-1b43
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:48Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11da-1b62
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:49Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11eb-1b81
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:50Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-11fc-1ba0
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:51Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-120d-1bbf
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:52Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-121e-1bde
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:53Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-122f-1bfd
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:54Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1240-1c1c
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:55Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1251-1c3b
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:56Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1262-1c5a
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:57Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1273-1c79
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:58Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1284-1c98
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:00:59Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-1295-1cb7
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:00Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12a6-1cd6
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:01Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12b7-1cf5
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:02Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12c8-1d14
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:03Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12d9-1d33
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:04Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12ea-1d52
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:05Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-12fb-1d71
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:06Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-130c-1d90
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'
+2026-11-18T14:01:07Z ERROR webhook-api Failed handling /api/webhooks/stripe status=500 req_id=req-131d-1daf
+Traceback (most recent call last):
+  File "/srv/app/webhooks/stripe.py", line 41, in verify_signature
+    secret = os.environ["STRIPE_WEBHOOK_SECRET"]
+KeyError: 'STRIPE_WEBHOOK_SECRET'

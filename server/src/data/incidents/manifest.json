@@ -1,0 +1,138 @@
+[
+  {
+    "id": "dev-01",
+    "split": "dev",
+    "file": "dev/dev-01-db-pool-exhaustion.log",
+    "title": "Database Pool Exhaustion Under Slow Lock",
+    "expectedRootCause": "Long-running unindexed query on invoices table exhausted the PostgreSQL connection pool, causing 504 gateway timeouts.",
+    "requiredKeywords": [
+      "pool",
+      "postgres",
+      "invoices",
+      "query"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-02",
+    "split": "dev",
+    "file": "dev/dev-02-nginx-upstream-crash.log",
+    "title": "Nginx 502 From Upstream Worker OOM Kill",
+    "expectedRootCause": "The search-worker process ran out of memory (OOM killed with SIGKILL/137) during bulk index refresh, causing nginx 502 connection refused errors.",
+    "requiredKeywords": [
+      "oom",
+      "memory",
+      "search-worker",
+      "502"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-03",
+    "split": "dev",
+    "file": "dev/dev-03-python-config-keyerror.log",
+    "title": "Python KeyError After Secret Manifest Change",
+    "expectedRootCause": "Config reload omitted STRIPE_WEBHOOK_SECRET from the environment manifest, causing Python KeyError 500 tracebacks in webhook-api.",
+    "requiredKeywords": [
+      "STRIPE_WEBHOOK_SECRET",
+      "KeyError",
+      "config"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-04",
+    "split": "dev",
+    "file": "dev/dev-04-redis-eviction-storm.log",
+    "title": "Redis Maxmemory Eviction Causing 401 Auth Spike",
+    "expectedRootCause": "Redis reached maxmemory (512MB) and evicted/rejected session keys, causing widespread 401 Unauthorized responses at the API gateway.",
+    "requiredKeywords": [
+      "redis",
+      "maxmemory",
+      "session",
+      "401"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-05",
+    "split": "dev",
+    "file": "dev/dev-05-tls-cert-expired.log",
+    "title": "Expired Internal TLS Certificate Blocking Payments",
+    "expectedRootCause": "The TLS certificate for payments.internal expired, breaking TLS handshakes from checkout-svc and causing 503 Service Unavailable errors.",
+    "requiredKeywords": [
+      "certificate",
+      "expired",
+      "payments.internal",
+      "tls"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-06",
+    "split": "dev",
+    "file": "dev/dev-06-dns-resolution-failure.log",
+    "title": "CoreDNS Crash Causing DNS Resolution Failures",
+    "expectedRootCause": "CoreDNS crashed due to a syntax error in Corefile, causing name resolution failures (Errno -3) when order-worker called inventory.internal.",
+    "requiredKeywords": [
+      "coredns",
+      "dns",
+      "name resolution",
+      "corefile"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "dev-07",
+    "split": "dev",
+    "file": "dev/dev-07-insufficient-evidence.log",
+    "title": "Routine Healthy Logs With No Outage Clue",
+    "expectedRootCause": "Not enough evidence: logs only show routine 200 healthchecks and minor 404 asset requests with no outage or root cause.",
+    "requiredKeywords": [
+      "not enough evidence"
+    ],
+    "insufficientEvidenceExpected": true
+  },
+  {
+    "id": "unseen-01",
+    "split": "unseen",
+    "file": "unseen/unseen-01-disk-full-wal.log",
+    "title": "Disk Full Halts PostgreSQL WAL Writes",
+    "expectedRootCause": "Disk volume /var/lib/postgresql/data ran out of space, causing PostgreSQL WAL write failure (No space left on device) and 500 errors in ledger-api.",
+    "requiredKeywords": [
+      "disk",
+      "space",
+      "wal",
+      "postgres"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "unseen-02",
+    "split": "unseen",
+    "file": "unseen/unseen-02-python-json-decode.log",
+    "title": "Upstream HTML Error Triggers Python JSONDecodeError",
+    "expectedRootCause": "Upstream carrier API returned an HTML 503 response instead of JSON, triggering Python JSONDecodeError tracebacks in fulfillment-svc.",
+    "requiredKeywords": [
+      "jsondecodeerror",
+      "html",
+      "503",
+      "carrier"
+    ],
+    "insufficientEvidenceExpected": false
+  },
+  {
+    "id": "unseen-03",
+    "split": "unseen",
+    "file": "unseen/unseen-03-rate-limit-429-cascade.log",
+    "title": "Zero-Backoff Retry Storm Triggers 429 and 504 Cascade",
+    "expectedRootCause": "A batch campaign with 0ms retry backoff triggered a 429 rate-limit retry storm against the SMS provider, saturating workers and causing 504 timeouts on /api/signup.",
+    "requiredKeywords": [
+      "429",
+      "retry",
+      "sms",
+      "504"
+    ],
+    "insufficientEvidenceExpected": false
+  }
+]

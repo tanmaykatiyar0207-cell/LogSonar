@@ -1,0 +1,126 @@
+2026-11-18T14:00:00Z INFO orders-api GET /api/orders/user-100 status=200 duration_ms=14
+2026-11-18T14:00:01Z WARN cache-client Redis miss for key=promo_banner_0, fetching from DB
+2026-11-18T14:00:02Z INFO orders-api GET /api/orders/user-101 status=200 duration_ms=15
+2026-11-18T14:00:04Z INFO orders-api GET /api/orders/user-102 status=200 duration_ms=16
+2026-11-18T14:00:06Z INFO orders-api GET /api/orders/user-103 status=200 duration_ms=17
+2026-11-18T14:00:08Z INFO orders-api GET /api/orders/user-104 status=200 duration_ms=18
+2026-11-18T14:00:10Z INFO orders-api GET /api/orders/user-105 status=200 duration_ms=19
+2026-11-18T14:00:12Z INFO orders-api GET /api/orders/user-106 status=200 duration_ms=20
+2026-11-18T14:00:14Z INFO orders-api GET /api/orders/user-107 status=200 duration_ms=21
+2026-11-18T14:00:15Z WARN cache-client Redis miss for key=promo_banner_3, fetching from DB
+2026-11-18T14:00:16Z INFO orders-api GET /api/orders/user-108 status=200 duration_ms=14
+2026-11-18T14:00:18Z INFO orders-api GET /api/orders/user-109 status=200 duration_ms=15
+2026-11-18T14:00:20Z INFO orders-api GET /api/orders/user-110 status=200 duration_ms=16
+2026-11-18T14:00:22Z INFO orders-api GET /api/orders/user-111 status=200 duration_ms=17
+2026-11-18T14:00:24Z INFO orders-api GET /api/orders/user-112 status=200 duration_ms=18
+2026-11-18T14:00:26Z INFO orders-api GET /api/orders/user-113 status=200 duration_ms=19
+2026-11-18T14:00:28Z INFO orders-api GET /api/orders/user-114 status=200 duration_ms=20
+2026-11-18T14:00:29Z WARN cache-client Redis miss for key=promo_banner_2, fetching from DB
+2026-11-18T14:00:30Z INFO orders-api GET /api/orders/user-115 status=200 duration_ms=21
+2026-11-18T14:00:32Z INFO orders-api GET /api/orders/user-116 status=200 duration_ms=14
+2026-11-18T14:00:34Z INFO orders-api GET /api/orders/user-117 status=200 duration_ms=15
+2026-11-18T14:00:36Z INFO orders-api GET /api/orders/user-118 status=200 duration_ms=16
+2026-11-18T14:00:38Z INFO orders-api GET /api/orders/user-119 status=200 duration_ms=17
+2026-11-18T14:00:40Z INFO orders-api GET /api/orders/user-120 status=200 duration_ms=18
+2026-11-18T14:00:42Z INFO orders-api GET /api/orders/user-121 status=200 duration_ms=19
+2026-11-18T14:00:43Z WARN cache-client Redis miss for key=promo_banner_1, fetching from DB
+2026-11-18T14:00:44Z INFO orders-api GET /api/orders/user-122 status=200 duration_ms=20
+2026-11-18T14:00:46Z INFO orders-api GET /api/orders/user-123 status=200 duration_ms=21
+2026-11-18T14:00:48Z INFO orders-api GET /api/orders/user-124 status=200 duration_ms=14
+2026-11-18T14:00:50Z INFO orders-api GET /api/orders/user-125 status=200 duration_ms=15
+2026-11-18T14:00:52Z INFO orders-api GET /api/orders/user-126 status=200 duration_ms=16
+2026-11-18T14:00:54Z INFO orders-api GET /api/orders/user-127 status=200 duration_ms=17
+2026-11-18T14:00:56Z INFO orders-api GET /api/orders/user-128 status=200 duration_ms=18
+2026-11-18T14:00:57Z WARN cache-client Redis miss for key=promo_banner_0, fetching from DB
+2026-11-18T14:00:58Z INFO orders-api GET /api/orders/user-129 status=200 duration_ms=19
+2026-11-18T14:01:00Z INFO orders-api GET /api/orders/user-130 status=200 duration_ms=20
+2026-11-18T14:01:02Z INFO orders-api GET /api/orders/user-131 status=200 duration_ms=21
+2026-11-18T14:01:04Z INFO orders-api GET /api/orders/user-132 status=200 duration_ms=14
+2026-11-18T14:01:06Z INFO orders-api GET /api/orders/user-133 status=200 duration_ms=15
+2026-11-18T14:01:08Z INFO orders-api GET /api/orders/user-134 status=200 duration_ms=16
+2026-11-18T14:01:12Z INFO orders-api Connected to postgres://appuser:P@ssw0rdSecret!@10.24.2.10:5432/ordersdb
+2026-11-18T14:01:14Z WARN postgres-db Slow query duration=4890 ms: SELECT * FROM order_audit WHERE created_at > '2026-11-01' (seq scan on 18M rows)
+2026-11-18T14:01:16Z WARN orders-api HikariPool-1 active=19/20 idle=1 waiting=4
+2026-11-18T14:01:18Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-3e8-1f4 active=20/20
+2026-11-18T14:01:18Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.10
+2026-11-18T14:01:19Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-3f9-213 active=20/20
+2026-11-18T14:01:20Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-40a-232 active=20/20
+2026-11-18T14:01:20Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.36
+2026-11-18T14:01:21Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-41b-251 active=20/20
+2026-11-18T14:01:22Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-42c-270 active=20/20
+2026-11-18T14:01:22Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.62
+2026-11-18T14:01:23Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-43d-28f active=20/20
+2026-11-18T14:01:24Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-44e-2ae active=20/20
+2026-11-18T14:01:24Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.88
+2026-11-18T14:01:25Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-45f-2cd active=20/20
+2026-11-18T14:01:26Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-470-2ec active=20/20
+2026-11-18T14:01:26Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.114
+2026-11-18T14:01:27Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-481-30b active=20/20
+2026-11-18T14:01:28Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-492-32a active=20/20
+2026-11-18T14:01:28Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.140
+2026-11-18T14:01:29Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4a3-349 active=20/20
+2026-11-18T14:01:30Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4b4-368 active=20/20
+2026-11-18T14:01:30Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.166
+2026-11-18T14:01:31Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4c5-387 active=20/20
+2026-11-18T14:01:32Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4d6-3a6 active=20/20
+2026-11-18T14:01:32Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.192
+2026-11-18T14:01:33Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4e7-3c5 active=20/20
+2026-11-18T14:01:34Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-4f8-3e4 active=20/20
+2026-11-18T14:01:34Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.218
+2026-11-18T14:01:35Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-509-403 active=20/20
+2026-11-18T14:01:36Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-51a-422 active=20/20
+2026-11-18T14:01:36Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.244
+2026-11-18T14:01:37Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-52b-441 active=20/20
+2026-11-18T14:01:38Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-53c-460 active=20/20
+2026-11-18T14:01:38Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.30
+2026-11-18T14:01:39Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-54d-47f active=20/20
+2026-11-18T14:01:40Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-55e-49e active=20/20
+2026-11-18T14:01:40Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.56
+2026-11-18T14:01:41Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-56f-4bd active=20/20
+2026-11-18T14:01:42Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-580-4dc active=20/20
+2026-11-18T14:01:42Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.82
+2026-11-18T14:01:43Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-591-4fb active=20/20
+2026-11-18T14:01:44Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5a2-51a active=20/20
+2026-11-18T14:01:44Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.108
+2026-11-18T14:01:45Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5b3-539 active=20/20
+2026-11-18T14:01:46Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5c4-558 active=20/20
+2026-11-18T14:01:46Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.134
+2026-11-18T14:01:47Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5d5-577 active=20/20
+2026-11-18T14:01:48Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5e6-596 active=20/20
+2026-11-18T14:01:48Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.160
+2026-11-18T14:01:49Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-5f7-5b5 active=20/20
+2026-11-18T14:01:50Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-608-5d4 active=20/20
+2026-11-18T14:01:50Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.186
+2026-11-18T14:01:51Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-619-5f3 active=20/20
+2026-11-18T14:01:52Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-62a-612 active=20/20
+2026-11-18T14:01:52Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.212
+2026-11-18T14:01:53Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-63b-631 active=20/20
+2026-11-18T14:01:54Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-64c-650 active=20/20
+2026-11-18T14:01:54Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.238
+2026-11-18T14:01:55Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-65d-66f active=20/20
+2026-11-18T14:01:56Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-66e-68e active=20/20
+2026-11-18T14:01:56Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.24
+2026-11-18T14:01:57Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-67f-6ad active=20/20
+2026-11-18T14:01:58Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-690-6cc active=20/20
+2026-11-18T14:01:58Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.50
+2026-11-18T14:01:59Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6a1-6eb active=20/20
+2026-11-18T14:02:00Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6b2-70a active=20/20
+2026-11-18T14:02:00Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.76
+2026-11-18T14:02:01Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6c3-729 active=20/20
+2026-11-18T14:02:02Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6d4-748 active=20/20
+2026-11-18T14:02:02Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.102
+2026-11-18T14:02:03Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6e5-767 active=20/20
+2026-11-18T14:02:04Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-6f6-786 active=20/20
+2026-11-18T14:02:04Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.128
+2026-11-18T14:02:05Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-707-7a5 active=20/20
+2026-11-18T14:02:06Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-718-7c4 active=20/20
+2026-11-18T14:02:06Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.1.154
+2026-11-18T14:02:07Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-729-7e3 active=20/20
+2026-11-18T14:02:08Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-73a-802 active=20/20
+2026-11-18T14:02:08Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.3.180
+2026-11-18T14:02:09Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-74b-821 active=20/20
+2026-11-18T14:02:10Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-75c-840 active=20/20
+2026-11-18T14:02:10Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.5.206
+2026-11-18T14:02:11Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-76d-85f active=20/20
+2026-11-18T14:02:12Z ERROR orders-api TimeoutError: failed to acquire connection from db pool after 5000ms req_id=req-77e-87e active=20/20
+2026-11-18T14:02:12Z ERROR nginx-proxy POST /api/orders failed status=504 upstream timed out (110: Connection timed out) client=10.24.7.232

@@ -1,0 +1,170 @@
+2026-11-18T14:00:00Z INFO billing-api GET /healthz status=200 duration_ms=2
+10.24.1.10 - - [18/Nov/2026:14:00:00 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-3e8-1f4
+2026-11-18T14:00:01Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:02Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:03Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:04Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:05Z INFO billing-api GET /healthz status=200 duration_ms=4
+10.24.6.75 - - [18/Nov/2026:14:00:05 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-43d-28f
+2026-11-18T14:00:06Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:07Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:08Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:09Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:10Z INFO billing-api GET /healthz status=200 duration_ms=3
+10.24.3.140 - - [18/Nov/2026:14:00:10 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-492-32a
+2026-11-18T14:00:11Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:12Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:13Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:14Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:15Z INFO billing-api GET /healthz status=200 duration_ms=2
+10.24.8.205 - - [18/Nov/2026:14:00:15 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-4e7-3c5
+2026-11-18T14:00:16Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:17Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:18Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:19Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:20Z INFO billing-api GET /healthz status=200 duration_ms=4
+10.24.5.30 - - [18/Nov/2026:14:00:20 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-53c-460
+2026-11-18T14:00:21Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:22Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:23Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:24Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:25Z INFO billing-api GET /healthz status=200 duration_ms=3
+10.24.2.95 - - [18/Nov/2026:14:00:25 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-591-4fb
+2026-11-18T14:00:26Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:27Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:28Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:29Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:30Z INFO billing-api GET /healthz status=200 duration_ms=2
+10.24.7.160 - - [18/Nov/2026:14:00:30 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-5e6-596
+2026-11-18T14:00:31Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:32Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:33Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:34Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:35Z INFO billing-api GET /healthz status=200 duration_ms=4
+10.24.4.225 - - [18/Nov/2026:14:00:35 +0000] "GET /robots.txt HTTP/1.1" 404 142 "-" "Googlebot/2.1" req_id=req-63b-631
+2026-11-18T14:00:36Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:37Z INFO billing-api GET /healthz status=200 duration_ms=3
+2026-11-18T14:00:38Z INFO billing-api GET /healthz status=200 duration_ms=4
+2026-11-18T14:00:39Z INFO billing-api GET /healthz status=200 duration_ms=2
+2026-11-18T14:00:44Z WARN postgres-primary Long-running unindexed query duration=6120 ms holding RowExclusiveLock on table invoices pid=9914
+2026-11-18T14:00:46Z WARN billing-api DB connection pool usage 18/20 active, 6 queries waiting
+2026-11-18T14:00:48Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-a8c-e10
+2026-11-18T14:00:48Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.10
+2026-11-18T14:00:49Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-a9d-e2f
+2026-11-18T14:00:49Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.23
+2026-11-18T14:00:50Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-aae-e4e
+2026-11-18T14:00:50Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.36
+2026-11-18T14:00:51Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-abf-e6d
+2026-11-18T14:00:51Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.49
+2026-11-18T14:00:52Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-ad0-e8c
+2026-11-18T14:00:52Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.62
+2026-11-18T14:00:53Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-ae1-eab
+2026-11-18T14:00:53Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.75
+2026-11-18T14:00:54Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-af2-eca
+2026-11-18T14:00:54Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.88
+2026-11-18T14:00:55Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b03-ee9
+2026-11-18T14:00:55Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.101
+2026-11-18T14:00:56Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b14-f08
+2026-11-18T14:00:56Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.114
+2026-11-18T14:00:57Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b25-f27
+2026-11-18T14:00:57Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.127
+2026-11-18T14:00:58Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b36-f46
+2026-11-18T14:00:58Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.140
+2026-11-18T14:00:59Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b47-f65
+2026-11-18T14:00:59Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.153
+2026-11-18T14:01:00Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b58-f84
+2026-11-18T14:01:00Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.166
+2026-11-18T14:01:01Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b69-fa3
+2026-11-18T14:01:01Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.179
+2026-11-18T14:01:02Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b7a-fc2
+2026-11-18T14:01:02Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.192
+2026-11-18T14:01:03Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b8b-fe1
+2026-11-18T14:01:03Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.205
+2026-11-18T14:01:04Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-b9c-1000
+2026-11-18T14:01:04Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.218
+2026-11-18T14:01:05Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-bad-101f
+2026-11-18T14:01:05Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.231
+2026-11-18T14:01:06Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-bbe-103e
+2026-11-18T14:01:06Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.244
+2026-11-18T14:01:07Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-bcf-105d
+2026-11-18T14:01:07Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.17
+2026-11-18T14:01:08Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-be0-107c
+2026-11-18T14:01:08Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.30
+2026-11-18T14:01:09Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-bf1-109b
+2026-11-18T14:01:09Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.43
+2026-11-18T14:01:10Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c02-10ba
+2026-11-18T14:01:10Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.56
+2026-11-18T14:01:11Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c13-10d9
+2026-11-18T14:01:11Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.69
+2026-11-18T14:01:12Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c24-10f8
+2026-11-18T14:01:12Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.82
+2026-11-18T14:01:13Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c35-1117
+2026-11-18T14:01:13Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.95
+2026-11-18T14:01:14Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c46-1136
+2026-11-18T14:01:14Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.108
+2026-11-18T14:01:15Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c57-1155
+2026-11-18T14:01:15Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.121
+2026-11-18T14:01:16Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c68-1174
+2026-11-18T14:01:16Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.134
+2026-11-18T14:01:17Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c79-1193
+2026-11-18T14:01:17Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.147
+2026-11-18T14:01:18Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c8a-11b2
+2026-11-18T14:01:18Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.160
+2026-11-18T14:01:19Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-c9b-11d1
+2026-11-18T14:01:19Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.173
+2026-11-18T14:01:20Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-cac-11f0
+2026-11-18T14:01:20Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.186
+2026-11-18T14:01:21Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-cbd-120f
+2026-11-18T14:01:21Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.199
+2026-11-18T14:01:22Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-cce-122e
+2026-11-18T14:01:22Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.212
+2026-11-18T14:01:23Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-cdf-124d
+2026-11-18T14:01:23Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.225
+2026-11-18T14:01:24Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-cf0-126c
+2026-11-18T14:01:24Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.238
+2026-11-18T14:01:25Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d01-128b
+2026-11-18T14:01:25Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.11
+2026-11-18T14:01:26Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d12-12aa
+2026-11-18T14:01:26Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.24
+2026-11-18T14:01:27Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d23-12c9
+2026-11-18T14:01:27Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.37
+2026-11-18T14:01:28Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d34-12e8
+2026-11-18T14:01:28Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.50
+2026-11-18T14:01:29Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d45-1307
+2026-11-18T14:01:29Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.63
+2026-11-18T14:01:30Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d56-1326
+2026-11-18T14:01:30Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.76
+2026-11-18T14:01:31Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d67-1345
+2026-11-18T14:01:31Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.89
+2026-11-18T14:01:32Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d78-1364
+2026-11-18T14:01:32Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.102
+2026-11-18T14:01:33Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d89-1383
+2026-11-18T14:01:33Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.115
+2026-11-18T14:01:34Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-d9a-13a2
+2026-11-18T14:01:34Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.128
+2026-11-18T14:01:35Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-dab-13c1
+2026-11-18T14:01:35Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.141
+2026-11-18T14:01:36Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-dbc-13e0
+2026-11-18T14:01:36Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.154
+2026-11-18T14:01:37Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-dcd-13ff
+2026-11-18T14:01:37Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.167
+2026-11-18T14:01:38Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-dde-141e
+2026-11-18T14:01:38Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.180
+2026-11-18T14:01:39Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-def-143d
+2026-11-18T14:01:39Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.193
+2026-11-18T14:01:40Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e00-145c
+2026-11-18T14:01:40Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.5.206
+2026-11-18T14:01:41Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e11-147b
+2026-11-18T14:01:41Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.6.219
+2026-11-18T14:01:42Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e22-149a
+2026-11-18T14:01:42Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.7.232
+2026-11-18T14:01:43Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e33-14b9
+2026-11-18T14:01:43Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.8.245
+2026-11-18T14:01:44Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e44-14d8
+2026-11-18T14:01:44Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.1.18
+2026-11-18T14:01:45Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e55-14f7
+2026-11-18T14:01:45Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.2.31
+2026-11-18T14:01:46Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e66-1516
+2026-11-18T14:01:46Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.3.44
+2026-11-18T14:01:47Z ERROR billing-api psycopg2.pool.PoolError: connection pool exhausted (20/20 connections in use) req_id=req-e77-1535
+2026-11-18T14:01:47Z ERROR api-gateway POST /api/v1/invoices status=504 Gateway Timeout client=10.24.4.57
